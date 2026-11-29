@@ -1,8 +1,10 @@
-# Job-analysis
+# 기업 분석 리포트 자동화
 
-매일 아침 9시쯤, 내 경력에 맞는 채용공고를 골라 점수를 매긴 리포트가 이 페이지에 올라온다.
+매일 아침 9시쯤, 기업들이 올린 채용공고를 내 경력과 맞춰 보고 점수를 매긴 리포트가 이 페이지에 올라온다.
 
 리포트: https://dongjun-ji.github.io/Job-analysis/
+
+![리포트 화면](docs/images/report.png)
 
 <!-- ops:start -->2026.11.20부터 매일 운영 중 · 누적 10일<!-- ops:end -->
 
@@ -15,6 +17,8 @@ AI 도구로 우주산업 동향을 정리하다가, 같은 방식으로 채용�
 그래서 이 일을 AI한테 넘기고, 컨설턴트가 말한 GitHub Actions로 매일 알아서 돌아가게 만들었다. 리포트에 매일 "공통 요구 역량"이 같이 나오는 것도 처음 출발점이 트렌드 분석이었기 때문이다.
 
 ## 어떻게 돌아가나
+
+![흐름도](docs/images/flow.png)
 
 매일 08:52에 Claude 예약 작업이 돈다. 저장소에 있는 기준 문서(`config/prompt.md`)와 프로필을 읽고, 웹에서 공고를 찾아 원문까지 열어 본 다음, 결과를 `data/reports/날짜.json`으로 올린다. 이 파일이 올라오면 GitHub Actions가 받아서 형식을 검사하고 HTML을 만들어 GitHub Pages에 올린다.
 
@@ -69,4 +73,5 @@ templates/report.html                리포트 디자인
 data/reports/                        날짜별 분석 결과
 data/history.json                    날짜별 추천 기록
 docs/                                GitHub Pages로 공개되는 리포트
+docs/images/                         README용 흐름도·결과 화면
 ```
