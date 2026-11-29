@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-11-29",
+    "ops": {
+      "searches": 21,
+      "fetched": 31,
+      "excluded": [
+        "디플에이치알 Operations Manager(원티드 원문 '마감된 공고' 표시, 인디스워크 게시글과 상충해 제외)",
+        "버즈빌 [Revenue Product] Operation Manager(인디스워크 게시글 삭제, 원티드 원문에서 모집 중 근거 확인 실패)",
+        "디써클 오퍼레이션 담당자(오늘 원문 열림, 같은 회사 프로젝트 매니저 공고와 업무 중복)",
+        "오후두시랩 사업운영 및 경영지원 매니저, 무사퇴근 B2B SaaS 서비스 운영·기획 담당자, 헤렌 [공비서] CX 매니저(원티드 원문 마감된 공고 표시)",
+        "카카오뱅크 IT 기획 담당자(마감 표시, 마감일 경과), 아이패밀리SC 해외 수출 운영 담당자(마감된 공고 표시)",
+        "인플루디오 포카마켓 글로벌 운영 매니저(마감일 2026.10.20 경과, 경력 3년 이상)",
+        "넥스트챕터 Sales Operations Manager(마감된 공고 표시, 경력 2~6년)",
+        "리디 글로벌 자유연재 플랫폼 운영 매니저(경력 3년 이상, 네이티브 영어 필수)",
+        "EO STUDIO 액셀러레이팅 매니저(입사 시 3개월 계약 우선, 인턴·계약직 병행 모집)",
+        "커넥팅더닷츠 째깍원정대 운영 매니저(1년 계약직), 이너트립 운영매니저(경기 부천 근무)",
+        "원티드랩 Product Owner(경력 7년 이상), 버핏서울 영업기획 매니저(경력 5~12년)",
+        "디써클 AI 기반 기술사업화 담당자(기술사업화 자격증 필수), 디써클 정부 과제 컨설팅 담당자(정부 R&D 컨설팅 2년 이상 필수)",
+        "가온칩스 신입 HR 담당자, 헤렌 뷰티 브랜드 마케터, 원티드랩 브랜드 디자이너, 아정네트웍스 자금 담당자(직무 불일치)",
+        "에치엠엘리베이터 사업운영(해외) 경력(원문에 업무·경력 요건 정보 없음)",
+        "인티그레이션 운영 매니저(2025년 게시, 마감)",
+        "토스씨엑스 Operations Manager(오늘 원문 재확인 실패)",
+        "원티드 1건·캐치 4건·더팀스 2건·리멤버 1건·인디스워크 1건(원문 페이지 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "디써클",
+        "title": "프로젝트 매니저",
+        "total": 76,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/397382"
+      },
+      {
+        "company": "헤렌(HERREN)",
+        "title": "공비서 B2B 운영 매니저",
+        "total": 72,
+        "deadline_text": "확인 필요 (조기 마감 가능 안내만 있음)",
+        "url": "https://inthiswork.com/archives/412181"
+      },
+      {
+        "company": "버즈빌",
+        "title": "[Frontier] Operation Manager (경력 3년 미만)",
+        "total": 67,
+        "deadline_text": "채용 시 마감",
+        "url": "https://career.rememberapp.co.kr/job/posting/342262"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2G 사업 운영 매니저 (미래내일 일경험 사업)",
+        "total": 67,
+        "deadline_text": "채용 시 마감",
+        "url": "https://career.rememberapp.co.kr/job/posting/344877"
+      },
+      {
+        "company": "나라스페이스테크놀로지",
+        "title": "[운영] 서비스 기획자 (경력 1년~5년)",
+        "total": 54,
+        "deadline_text": "채용 시 마감",
+        "url": "https://career.rememberapp.co.kr/job/posting/341733"
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "ops": {
       "searches": 18,
