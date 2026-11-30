@@ -118,6 +118,13 @@ def enrich(report: dict, day: date, seen_urls: set[str]) -> dict:
             names = ", ".join(f"{j['company']} {j['title']}" for j in marked)
             report.setdefault("briefing", []).insert(
                 0, f"코드가 원문을 다시 열어 확인한 결과 {names}에 마감 표시가 있어 오늘 목록에서 뺐습니다. 아래 문장 중 이 공고를 언급한 부분은 무시해 주세요.")
+            gone = {j["company"] for j in marked} - {j["company"] for j in report["jobs"]}
+            if gone:
+                mentions = lambda text: any(c in str(text) for c in gone)
+                report["actions"] = [a for a in report.get("actions", []) if not mentions(a)]
+                if mentions(report.get("verdict", "")) and report["jobs"]:
+                    first = report["jobs"][0]
+                    report["verdict"] = f"원래 결론으로 꼽힌 공고가 마감돼 빠졌습니다. 오늘은 표 1위인 {first['company']} {first['title']}부터 확인하세요." 
     dropped = [j for j in report["jobs"] if j["total"] < MIN_SCORE]
     report["jobs"] = [j for j in report["jobs"] if j["total"] >= MIN_SCORE][:MAX_JOBS]
     for i, job in enumerate(report["jobs"], 1):
