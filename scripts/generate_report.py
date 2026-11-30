@@ -8,11 +8,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from check_open import check as check_posting
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -103,16 +105,30 @@ def enrich(report: dict, day: date, seen_urls: set[str]) -> dict:
 
     closed = [j for j in report["jobs"] if expired(j)]
     report["jobs"] = [j for j in report["jobs"] if not expired(j)]
+    # AI가 '모집 중'이라고 적어도, 원문에 마감 표시가 있으면 코드가 뺀다 (Actions에서만 실행)
+    marked = []
+    if os.environ.get("LIVE_OPEN_CHECK") == "1":
+        for j in report["jobs"]:
+            status, why = check_posting(j["url"])
+            if status == "closed":
+                j["closed_reason"] = why
+                marked.append(j)
+        report["jobs"] = [j for j in report["jobs"] if j not in marked]
+        if marked:
+            names = ", ".join(f"{j['company']} {j['title']}" for j in marked)
+            report.setdefault("briefing", []).insert(
+                0, f"코드가 원문을 다시 열어 확인한 결과 {names}에 마감 표시가 있어 오늘 목록에서 뺐습니다. 아래 문장 중 이 공고를 언급한 부분은 무시해 주세요.")
     dropped = [j for j in report["jobs"] if j["total"] < MIN_SCORE]
     report["jobs"] = [j for j in report["jobs"] if j["total"] >= MIN_SCORE][:MAX_JOBS]
     for i, job in enumerate(report["jobs"], 1):
         job["priority"] = i
     kept = {(j["company"], j["title"]) for j in report["jobs"]}
     report["top3"] = [t for t in report.get("top3", []) if (t.get("company"), t.get("title")) in kept][:3]
-    if dropped or closed:
+    if dropped or closed or marked:
         ops = report.setdefault("ops", {})
         ops.setdefault("excluded", [])
         ops["excluded"] += [f"{j['company']} {j['title']}(마감일 {j['deadline_iso']} 지남)" for j in closed]
+        ops["excluded"] += [f"{j['company']} {j['title']}({j['closed_reason']}, 코드 확인)" for j in marked]
         ops["excluded"] += [f"{j['company']} {j['title']}({j['total']}점, 50점 미만)" for j in dropped]
 
     jobs = report["jobs"]
