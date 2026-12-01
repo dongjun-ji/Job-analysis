@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>데일리 기업 분석 브리프 · 2026년 12월 1일 (화)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f1ec; --paper:#ffffff; --ink:#1a1d24; --muted:#6b7080; --line:#e6e2d9;
+  --hero:#121826; --hero-ink:#ffffff; --hero-sub:#b9c0cf;
+  --accent:#e8501f; --accent-ink:#ffffff; --sum-bg:#fdf4ea; --sum-line:#f3d9bd; --sum-title:#c2410c;
+  --good:#1f7a4d; --good-bg:#e5f4ec; --mid:#9a6700; --mid-bg:#fbf1d6; --low:#8a8f9c; --low-bg:#eef0f3;
+  --warn:#b42318; --warn-bg:#fde8e6; --link:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+    --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+    --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+    --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+    --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+  --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+  --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+  --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+  --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--link);word-break:break-all}
+.hero{background:var(--hero);color:var(--hero-ink);padding:40px 24px 32px}
+.eyebrow{letter-spacing:.14em;font-size:13px;color:var(--hero-sub);font-weight:500}
+.hero h1{margin:8px 0 10px;font-size:34px;font-weight:900;line-height:1.2}
+.hero .meta{color:var(--hero-sub);font-size:15px}
+.summary{background:var(--sum-bg);border-bottom:2px solid var(--sum-line);padding:24px}
+.summary h2{color:var(--sum-title);font-size:19px;margin:0 0 10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.kpi{background:var(--paper);border:1px solid var(--sum-line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-weight:900}
+.kpi span{font-size:12px;color:var(--muted)}
+section{padding:28px 24px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.badge{background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.sec-head h2{margin:0;font-size:22px;font-weight:900}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.score{display:inline-block;font-weight:900;padding:2px 9px;border-radius:8px;white-space:nowrap}
+.s-high{color:var(--good);background:var(--good-bg)}
+.s-mid{color:var(--mid);background:var(--mid-bg)}
+.s-low{color:var(--low);background:var(--low-bg)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--low-bg);color:var(--muted);margin-left:4px;white-space:nowrap}
+.tag.re{background:var(--mid-bg);color:var(--mid)}
+.tag.urgent{background:var(--warn-bg);color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px;font-size:12px;color:var(--muted)}
+.bars div b{display:block;color:var(--ink);font-size:15px}
+.rank{font-size:40px;font-weight:900;color:var(--accent);line-height:1;margin-right:6px}
+.top h3{display:flex;align-items:baseline}
+.quote{border-left:4px solid var(--accent);background:var(--sum-bg);padding:12px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:15px}
+ol.actions{padding-left:20px;margin:0}
+ol.actions li{margin:10px 0}
+.verdict{background:var(--hero);color:var(--hero-ink);padding:28px 24px}
+.verdict h2{margin:0 0 8px;font-size:15px;color:var(--hero-sub);letter-spacing:.08em;font-weight:500}
+.verdict p{margin:0;font-size:19px;font-weight:700;line-height:1.6}
+.note{font-size:13px;color:var(--muted)}
+.sources{font-size:13px}
+.sources li{margin:4px 0}
+footer{padding:20px 24px 40px;font-size:12px;color:var(--muted)}
+@media (max-width:480px){
+  .hero{padding:32px 16px 26px}.hero h1{font-size:28px}
+  section,.summary,.verdict,footer{padding-left:16px;padding-right:16px}
+  .kpi b{font-size:18px}
+  .card dl{grid-template-columns:1fr}.card dt{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">DAILY COMPANY BRIEF</div>
+    <h1>데일리 기업 분석 브리프</h1>
+    <div class="meta">2026년 12월 1일 (화) · 검색 기준 최근 7일 공고 · 운영 12일째</div>
+  </header>
+
+  <div class="summary">
+    <h2>오늘의 채용 브리핑</h2>
+    <ul>
+      <li>오늘은 원문을 열어 모집 중임을 확인한 공고 5개를 골랐습니다. 새 공고는 브레디스헬스케어 사업운영/전략 매니저와 인라이플 광고 매체 운영 담당자 두 개입니다.</li><li>1위는 브레디스헬스케어입니다. 고객 대응, 프로세스 문서화, 내부 데이터 분석 파이프라인 구축을 한 사람이 맡는 CEO Staff 자리라 매뉴얼 제작과 운영 기록 정리 경험을 그대로 꺼낼 수 있습니다. 다만 경력 요건이 3년 이상이라 약 2년 9개월과 몇 달 차이가 납니다.</li><li>점수만 보면 헤렌 공비서 B2B 운영 매니저가 여전히 가장 높습니다. 신입~3년 요건에 VOC와 데이터로 운영 개선점을 찾는 업무라 운영 경험과 가장 가깝습니다.</li><li>어제 1위였던 텔레픽스 공고는 오늘 원문을 열지 못해 넣지 않았고, 비누랩스 에브리타임 Operations Manager는 원티드 원문에 &#39;마감된 공고&#39; 표시가 있어 뺐습니다.</li><li>팀스파르타 B2G 운영, 헤렌, 나라스페이스테크놀로지 서비스 기획자는 오늘 원문을 다시 열어 지원 버튼이 남아 있는 것을 확인하고 재추천했습니다.</li>
+      
+    </ul>
+    <div class="kpis">
+      <div class="kpi"><b>2</b><span>새로 찾은 적합 공고</span></div>
+      <div class="kpi"><b>72</b><span>최고 적합도</span></div>
+      <div class="kpi"><b>-</b><span>가장 가까운 마감</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">TABLE</span><h2>채용공고 비교표</h2></div>
+    
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>기업명</th><th>직무</th><th>경력 요건</th><th>적합도</th><th>마감일</th><th>우선순위</th><th>링크</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td>브레디스헬스케어</td>
+            <td>[CEO Staff] 사업운영/전략 매니저</td>
+            <td>경력 3년 이상</td>
+            <td><span class="score s-mid">64</span></td>
+            <td>확인 필요 (마감일 표기 없음)</td>
+            <td>1</td>
+            <td><a href="https://bredis.career.greetinghr.com/ko/o/93169">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>헤렌(HERREN) <span class="tag re">재추천</span></td>
+            <td>공비서 B2B 운영 매니저</td>
+            <td>신입 ~ 3년</td>
+            <td><span class="score s-high">72</span></td>
+            <td>확인 필요 (조기 마감 가능 안내만 있음)</td>
+            <td>2</td>
+            <td><a href="https://inthiswork.com/archives/412181">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>팀스파르타 <span class="tag re">재추천</span></td>
+            <td>B2G 사업 운영 매니저 (미래내일 일경험 사업)</td>
+            <td>경력 1년~3년</td>
+            <td><span class="score s-mid">67</span></td>
+            <td>채용 시 마감</td>
+            <td>3</td>
+            <td><a href="https://career.rememberapp.co.kr/job/posting/344877">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>인라이플</td>
+            <td>광고 매체 운영 담당자 (신입 가능)</td>
+            <td>신입, 경력직</td>
+            <td><span class="score s-low">54</span></td>
+            <td>채용 시 마감</td>
+            <td>4</td>
+            <td><a href="https://linkareer.com/activity/355642">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>나라스페이스테크놀로지 <span class="tag re">재추천</span></td>
+            <td>[운영] 서비스 기획자 (경력 1년~5년)</td>
+            <td>경력 1년~5년</td>
+            <td><span class="score s-low">54</span></td>
+            <td>채용 시 마감</td>
+            <td>5</td>
+            <td><a href="https://career.rememberapp.co.kr/job/posting/341733">원문</a></td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    <p class="note">적합도 = 직무 경험 40 + 필수 자격 30 + 산업·도메인 20 + 근무 조건 10. 70점 이상 초록, 55~69 노랑, 그 아래 회색.</p>
+  </section>
+
+  
+  <section>
+    <div class="sec-head"><span class="badge">TREND</span><h2>공통 요구 역량</h2></div>
+    <p>운영 프로세스를 문서와 체크리스트로 바꾸고, 스프레드시트나 SQL로 운영 데이터를 정리해 개선점을 찾는 능력을 공통으로 요구합니다. AI 도구로 반복 업무를 줄여 본 경험을 묻는 공고도 계속 늘고 있습니다.</p>
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">DETAIL</span><h2>공고별 상세 분석</h2></div>
+    
+    <div class="card">
+      <h3>브레디스헬스케어 · [CEO Staff] 사업운영/전략 매니저</h3>
+      <div class="sub">서울 성동구 성수동 · 정규직 · 등록 확인 필요 / 마감 확인 필요 (마감일 표기 없음)</div>
+      <div class="bars">
+        <div><b>27/40</b>직무 경험</div>
+        <div><b>19/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 3년 이상 · 관련 업무 경력 3년 이상, 해외출장 결격사유 없음, 의료기기·바이오·헬스케어 학습 의지. 우대: 헬스케어 기업 사업운영·경영기획 경험, 10명 내외 스타트업 경험, Python·R 데이터 분석, CRM 툴 경험, 외국어 능통</dd>
+        <dt>맞는 역량</dt><dd>이슈 대응 매뉴얼 틀을 만들어 팀에 공유하고 반복 이슈를 문서로 정리한 경험이 문서화·시스템화 기반 프로세스 개선 업무와 맞음 / 약 11개월간 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 경험과 Python 역량이 내부 데이터 분석 파이프라인 구축 우대 조건과 연결됨 / 협력사 자료 요청을 보통 3일 안에 정리해 전달한 경험이 주요 고객 대응 업무와 이어짐</dd>
+        <dt>우선순위</dt><dd>1순위 · 최근 7일 추천 기록에 없는 새 공고 중 적합도가 가장 높고, 운영·문서화·데이터 정리를 한 자리에서 요구해 관제 운영 경험 전체를 설명할 수 있습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 그리팅 원문에 &#39;지원하기&#39; 버튼(지원 링크) 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://bredis.career.greetinghr.com/ko/o/93169">https://bredis.career.greetinghr.com/ko/o/93169</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>헤렌(HERREN) · 공비서 B2B 운영 매니저</h3>
+      <div class="sub">서울 성동구 서울숲 SK V1 Tower · 정규직 · 등록 확인 필요 / 마감 확인 필요 (조기 마감 가능 안내만 있음)</div>
+      <div class="bars">
+        <div><b>30/40</b>직무 경험</div>
+        <div><b>24/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>신입 ~ 3년 · Claude·ChatGPT 등 AI 활용 업무 경험, 커뮤니케이션과 문제 해결 능력, 반복 업무 개선 태도, 고객 관점 문제 이해. 우대: AI 업무 자동화, B2B SaaS 운영, 뷰티 업계 이해, 데이터 기반 성과 분석</dd>
+        <dt>맞는 역량</dt><dd>운영툴 불편 사항을 취합해 다음 프로젝트 개선안으로 전달한 경험이 VOC 기반 개선 업무와 맞음 / 선조치·보고 이슈를 나눠 대응 시간을 20분에서 10분으로 줄인 경험이 반복 운영 문제 개선 요건과 맞음 / 생성형 AI로 코드·논문 리뷰와 자료 요약을 해 온 경험이 AI 활용 필수 요건에 해당</dd>
+        <dt>우선순위</dt><dd>2순위 · 적합도 점수는 가장 높지만 최근 7일 안에 추천한 공고라 새 공고 다음에 두었습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 인디스워크 원문에 &#39;지원하러 가기&#39; 버튼 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://inthiswork.com/archives/412181">https://inthiswork.com/archives/412181</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>팀스파르타 · B2G 사업 운영 매니저 (미래내일 일경험 사업)</h3>
+      <div class="sub">서울 강남구 · 정규직 · 등록 확인 필요 / 마감 채용 시 마감</div>
+      <div class="bars">
+        <div><b>27/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1년~3년 · 이해관계자 신뢰 관계 형성과 소통, 운영 인력·일정 관리, 사업 공고·지침·법령 해석, 한글·Excel·Google Spreadsheet. 우대: B2G 운영, 취업지원·인턴십 프로그램 운영, 유관 기관 소통 경험</dd>
+        <dt>맞는 역량</dt><dd>현장 대리인으로 근무 스케줄을 재편성하고 본사와 협의해 근무자 배치를 마무리한 경험이 운영 인력 배분·조율 업무와 맞음 / 매 교신 내용과 이슈를 Daily Report로 공유한 경험이 성과 지표 관리와 연결됨</dd>
+        <dt>우선순위</dt><dd>3순위 · 경력 1~3년 요건과 인력·일정 운영 업무가 맞지만 재추천 공고이고 B2G 도메인 경험은 없습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 리멤버 원문 하단에 &#39;간편 지원하기&#39; 버튼 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://career.rememberapp.co.kr/job/posting/344877">https://career.rememberapp.co.kr/job/posting/344877</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>인라이플 · 광고 매체 운영 담당자 (신입 가능)</h3>
+      <div class="sub">서울 구로구 · 확인 필요 · 등록 확인 필요 / 마감 채용 시 마감</div>
+      <div class="bars">
+        <div><b>20/40</b>직무 경험</div>
+        <div><b>18/30</b>필수 자격</div>
+        <div><b>9/20</b>도메인</div>
+        <div><b>7/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>신입, 경력직 · 온라인 광고 비즈니스 이해, 광고 매체 운영·관리 이해, 데이터 기반 문제 파악과 개선안 도출, Excel·PowerPoint·AI 툴 활용, 제휴사·유관 부서 소통. 우대: 광고 플랫폼·미디어렙 경험, Ad Tech 이해, 매체 데이터 분석</dd>
+        <dt>맞는 역량</dt><dd>24시간 실시간 모니터링 중 이상을 1차 대응하고 데이터 누락 지점을 찾아 재수신한 경험이 광고 성과·데이터 관리 업무와 연결됨 / 협력사와 자료 요청·개선안을 주고받은 경험이 제휴사 관리 업무와 맞음</dd>
+        <dt>우선순위</dt><dd>4순위 · 새 공고이고 신입도 지원 가능하지만 광고 도메인 경험이 없고 고용 형태가 원문에 없어 확인이 필요합니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 링커리어 원문에 &#39;홈페이지 지원&#39; 버튼 있음, 종료 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://linkareer.com/activity/355642">https://linkareer.com/activity/355642</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>나라스페이스테크놀로지 · [운영] 서비스 기획자 (경력 1년~5년)</h3>
+      <div class="sub">서울 영등포구 · 확인 필요 (시용기간 3개월 후 고용 확정 문구만 있음) · 등록 확인 필요 / 마감 채용 시 마감</div>
+      <div class="bars">
+        <div><b>14/40</b>직무 경험</div>
+        <div><b>12/30</b>필수 자격</div>
+        <div><b>20/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1년~5년 · Web 또는 백오피스 기획 경력, UI·UX 설계, IA·플로우차트·기능정의서·화면설계서 작성, 데이터 기반 의사결정, 프로젝트 매니징. 우대: 우주·위성 도메인 경험, 기획~출시~운영 전체 사이클 경험, 영어 능통</dd>
+        <dt>맞는 역량</dt><dd>위성 지상국 운영사에서 2년 9개월간 위성 관제를 맡아 우주·위성 도메인 우대 조건에 해당 / 지식그래프 기반 챗봇 연구에서 민원인 질의 흐름을 설계한 경험이 사용자 플로우 설계와 연결됨</dd>
+        <dt>우선순위</dt><dd>5순위 · 위성 도메인은 정확히 맞지만 웹·백오피스 기획 실무 경력이 필수라 점수가 낮고 재추천 공고입니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 리멤버 원문 하단에 &#39;간편 지원하기&#39; 버튼 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://career.rememberapp.co.kr/job/posting/341733">https://career.rememberapp.co.kr/job/posting/341733</a></dd>
+      </dl>
+    </div>
+    
+  </section>
+
+  
+  <section class="top">
+    <div class="sec-head"><span class="badge">TOP 3</span><h2>오늘의 추천 TOP 3</h2></div>
+    
+    <div class="card">
+      <h3><span class="rank">1</span>브레디스헬스케어 · [CEO Staff] 사업운영/전략 매니저</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>오늘 찾은 새 공고 중 운영 프로세스 구축, 문서화, 데이터 정리를 함께 요구하는 유일한 정규직 자리입니다. 업무 예시가 넓어 관제 운영에서 한 일을 여러 업무에 대응시켜 설명하기 좋습니다.</dd>
+        <dt>이력서 강조점</dt><dd>매뉴얼 틀을 만들어 대응 시간을 20분에서 10분으로 줄인 경험과 11개월치 운영 기록을 엑셀로 정리해 공유한 경험</dd>
+        <dt>포트폴리오</dt><dd>이슈 대응 매뉴얼과 반복 이슈 정리 문서, 월 단위 운영 기록 정리 자료</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">2</span>헤렌(HERREN) · 공비서 B2B 운영 매니저</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>경력 요건(신입~3년)과 업무 내용이 가장 잘 맞아 오늘 공고 중 적합도 점수가 가장 높습니다.</dd>
+        <dt>이력서 강조점</dt><dd>운영툴 불편 사항을 취합해 개선안으로 전달한 경험과 생성형 AI 활용 경험</dd>
+        <dt>포트폴리오</dt><dd>이슈 대응 매뉴얼 틀 제작 과정과 반복 이슈 정리 문서</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">3</span>팀스파르타 · B2G 사업 운영 매니저 (미래내일 일경험 사업)</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>경력 1~3년 요건이 정확히 맞고, 운영 인력 배분과 일정 조율이 핵심 업무라 현장 대리인 경험을 바로 쓸 수 있습니다.</dd>
+        <dt>이력서 강조점</dt><dd>현장 대리인으로 근무 스케줄을 재편성하고 사업 종료 때 본사와 협의해 근무자 2명 모두 1지망 사업장에 배치한 경험</dd>
+        <dt>포트폴리오</dt><dd>Daily Report 운영 사례와 근무 스케줄 재편성 자료</dd>
+      </dl>
+    </div>
+    
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">TODO</span><h2>오늘 해야 할 액션 3가지</h2></div>
+    <ol class="actions">
+      <li>브레디스헬스케어 공고의 업무 예시 중 &#39;문서화·시스템화 기반 프로세스 개선&#39;과 &#39;데이터 분석 파이프라인&#39; 두 줄에 맞춰 이력서 경험 순서를 바꾸고 오늘 지원하기</li><li>헤렌 공고의 외부 지원 페이지를 열어 제출 서류를 확인하고 이력서 제출하기</li><li>인라이플 공고의 고용 형태(정규직 여부)를 회사 채용 페이지나 담당자 문의로 확인하기</li>
+    </ol>
+  </section>
+
+  <div class="verdict">
+    <h2>오늘의 한 줄 결론</h2>
+    <p>브레디스헬스케어 [CEO Staff] 사업운영/전략 매니저입니다. 새 공고이고 정규직이며, 프로세스 문서화와 데이터 정리를 함께 맡는 자리라 매뉴얼 제작과 운영 기록 정리 경험이 바로 쓰입니다. 경력 3년 이상 요건과 몇 달 차이가 있지만 지원을 막을 만큼 큰 차이는 아닙니다.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">SOURCE</span><h2>출처</h2></div>
+    <ul class="sources">
+      <li><a href="https://bredis.career.greetinghr.com/ko/o/93169">브레디스헬스케어 [CEO Staff] 사업운영/전략 매니저</a></li><li><a href="https://inthiswork.com/archives/412181">헤렌(HERREN) 공비서 B2B 운영 매니저</a></li><li><a href="https://career.rememberapp.co.kr/job/posting/344877">팀스파르타 B2G 사업 운영 매니저 (미래내일 일경험 사업)</a></li><li><a href="https://linkareer.com/activity/355642">인라이플 광고 매체 운영 담당자 (신입 가능)</a></li><li><a href="https://career.rememberapp.co.kr/job/posting/341733">나라스페이스테크놀로지 [운영] 서비스 기획자 (경력 1년~5년)</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="badge">OPS</span><h2>운영 지표</h2></div>
+    <p class="note">2026.11.20부터 매일 운영 중 · 누적 12일</p>
+    <p class="note">오늘 검색 17회 · 원문 확인 27건 · 검토 후 제외 13건 · 추천 5건</p>
+    
+    <p class="note">제외한 공고: 휴머스온 전략기획 담당자(유관 경력 5년 이상), 시마크로 Business Operations Manager(경력 4~8년), 원티드랩 Product Owner(경력 7년 이상) / 의식주컴퍼니 Biz Ops Manager/CEO Staff(경력 5~7년, 경기 군포 근무) / 인플루디오 포카마켓 글로벌 운영 매니저(마감일 2026.10.20 경과, 경력 3년 이상) / 핀타에이아이 Business Operations Associate(마감일 2026.11.02 경과) / 비누랩스 Operations Manager·Senior Operations Manager(리멤버 마감일 2026.10.17 경과, 원티드 원문 &#39;마감된 공고&#39; 표시) / 케이시크릿 Operation Manager, 오픈서베이 Operations Manager(리멤버 원문 &#39;마감된 공고&#39; 표시) / 주성엔지니어링 신입 Manager·Engineer 집중 채용(마감기한 2026.11.17 경과, 마감 표시) / 플레이스앤 영업운영 매니저(1년 계약직, 경력 3~8년), 이너트립 운영매니저(1년 계약직, 경기 부천 근무) / 커넥팅더닷츠 째깍원정대 운영 매니저(1년 계약직), 인티그레이션 운영 매니저 3건(계약직), 크레이버코퍼레이션 물류 운영 매니저(계약직) / 토스플레이스 Business Operations Manager(POS 솔루션 실무 이해 필수로 적합도 50점 미만) / The SMC AE/소셜운영(광고 AE 직무로 희망 직무 불일치) / 텔레픽스 해외사업 Account Manager(오늘 원문 열기 실패) / 원티드 5건·리멤버 1건·캐치 3건(원문 페이지 열기 실패)</p>
+    
+    
+    <p class="note">지난 리포트:
+      <a href="../archive/2026-12-01.html">12-01</a> · <a href="../archive/2026-11-30.html">11-30</a> · <a href="../archive/2026-11-29.html">11-29</a> · <a href="../archive/2026-11-28.html">11-28</a> · <a href="../archive/2026-11-27.html">11-27</a> · <a href="../archive/2026-11-26.html">11-26</a> · <a href="../archive/2026-11-25.html">11-25</a> · <a href="../archive/2026-11-24.html">11-24</a> · <a href="../archive/2026-11-23.html">11-23</a> · <a href="../archive/2026-11-22.html">11-22</a> · <a href="../archive/2026-11-21.html">11-21</a> · <a href="../archive/2026-11-20.html">11-20</a>
+    </p>
+    
+  </section>
+
+  <footer>Claude 예약 작업이 공고를 분석하고, GitHub Actions가 매일 자동으로 만든 페이지예요. 생성 2026-12-01 09:02 KST</footer>
+</div>
+</body>
+</html>
