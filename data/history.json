@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-04",
+    "ops": {
+      "searches": 15,
+      "fetched": 23,
+      "excluded": [
+        "브릿지웍스 캐시모어 CEO Staff, 벙커키즈 [위프] Operation Manager, 러닝포인트 서비스 운영 매니저, 헤렌 [공비서] CX 매니저(원티드 원문 '마감된 공고' 표시)",
+        "텔레픽스 [SW개발팀] 웹서비스 기획자(리멤버 원문 '마감된 공고' 표시, 경력 3년 이상)",
+        "더파운더즈 [CEO Staff] RA 전략기획 전환형 인턴(인턴, 인디스워크 '마감된 공고 혹은 비공개' 표시)",
+        "G마켓 영업 관리/전략 기획 운영 매니저, 버킷플레이스 커머스 사업 운영 매니저(원문 마감 표시)",
+        "로트박스 운영 매니저(마감일 2026.05.06 경과)",
+        "IBK투자증권 단기계약직, 인티그레이션 운영 매니저(계약직)",
+        "아이샵케어 사업 운영 매니저(경력 5년 이상), 패스트파이브 사업기획·운영 매니저(경력 3년 이상, 제휴·입점 영업 경력 필수로 적합도 50점 미만)",
+        "헤렌 [공비서] 뷰티 상품기획 BM 리더(뷰티 BM 경력 3년 이상 필수), 블리몽키즈 풀필먼트 운영 담당자(물류·3PL 운영 경력 필수)",
+        "헤렌 [브랜다즈] CX 매니저, NIT Service HR운영 담당자(희망 직무 불일치)",
+        "원티드 7건·더팀스 1건·리멤버 1건(원문 페이지 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "페이히어",
+        "title": "비즈니스 오퍼레이션 매니저 (GTM 엔지니어)",
+        "total": 71,
+        "deadline_text": "2026-12-09",
+        "url": "https://freehire.me/jobs/pintekeu-seutateueob-peihieo-bijeuniseu-opeoreisyeon-maenijeo-gtm-enjinieo-ju-peihieo-yms2wt74"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 71,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "헤렌(HERREN)",
+        "title": "공비서 B2B 운영 매니저",
+        "total": 72,
+        "deadline_text": "확인 필요 (조기 마감 가능 안내만 있음)",
+        "url": "https://inthiswork.com/archives/412181"
+      },
+      {
+        "company": "토스랩(JANDI)",
+        "title": "[잔디] Business Operations Manager",
+        "total": 70,
+        "deadline_text": "2026.12.15",
+        "url": "https://www.wanted.co.kr/wd/396548"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.12",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "나라스페이스테크놀로지",
+        "title": "[운영] 서비스 기획자 (경력 1년~5년)",
+        "total": 54,
+        "deadline_text": "채용 시 마감",
+        "url": "https://career.rememberapp.co.kr/job/posting/341733"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "ops": {
       "searches": 15,

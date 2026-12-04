@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>데일리 기업 분석 브리프 · 2026년 12월 4일 (금)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f1ec; --paper:#ffffff; --ink:#1a1d24; --muted:#6b7080; --line:#e6e2d9;
+  --hero:#121826; --hero-ink:#ffffff; --hero-sub:#b9c0cf;
+  --accent:#e8501f; --accent-ink:#ffffff; --sum-bg:#fdf4ea; --sum-line:#f3d9bd; --sum-title:#c2410c;
+  --good:#1f7a4d; --good-bg:#e5f4ec; --mid:#9a6700; --mid-bg:#fbf1d6; --low:#8a8f9c; --low-bg:#eef0f3;
+  --warn:#b42318; --warn-bg:#fde8e6; --link:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+    --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+    --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+    --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+    --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+  --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+  --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+  --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+  --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--link);word-break:break-all}
+.hero{background:var(--hero);color:var(--hero-ink);padding:40px 24px 32px}
+.eyebrow{letter-spacing:.14em;font-size:13px;color:var(--hero-sub);font-weight:500}
+.hero h1{margin:8px 0 10px;font-size:34px;font-weight:900;line-height:1.2}
+.hero .meta{color:var(--hero-sub);font-size:15px}
+.summary{background:var(--sum-bg);border-bottom:2px solid var(--sum-line);padding:24px}
+.summary h2{color:var(--sum-title);font-size:19px;margin:0 0 10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.kpi{background:var(--paper);border:1px solid var(--sum-line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-weight:900}
+.kpi span{font-size:12px;color:var(--muted)}
+section{padding:28px 24px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.badge{background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.sec-head h2{margin:0;font-size:22px;font-weight:900}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.score{display:inline-block;font-weight:900;padding:2px 9px;border-radius:8px;white-space:nowrap}
+.s-high{color:var(--good);background:var(--good-bg)}
+.s-mid{color:var(--mid);background:var(--mid-bg)}
+.s-low{color:var(--low);background:var(--low-bg)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--low-bg);color:var(--muted);margin-left:4px;white-space:nowrap}
+.tag.re{background:var(--mid-bg);color:var(--mid)}
+.tag.urgent{background:var(--warn-bg);color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px;font-size:12px;color:var(--muted)}
+.bars div b{display:block;color:var(--ink);font-size:15px}
+.rank{font-size:40px;font-weight:900;color:var(--accent);line-height:1;margin-right:6px}
+.top h3{display:flex;align-items:baseline}
+.quote{border-left:4px solid var(--accent);background:var(--sum-bg);padding:12px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:15px}
+ol.actions{padding-left:20px;margin:0}
+ol.actions li{margin:10px 0}
+.verdict{background:var(--hero);color:var(--hero-ink);padding:28px 24px}
+.verdict h2{margin:0 0 8px;font-size:15px;color:var(--hero-sub);letter-spacing:.08em;font-weight:500}
+.verdict p{margin:0;font-size:19px;font-weight:700;line-height:1.6}
+.note{font-size:13px;color:var(--muted)}
+.sources{font-size:13px}
+.sources li{margin:4px 0}
+footer{padding:20px 24px 40px;font-size:12px;color:var(--muted)}
+@media (max-width:480px){
+  .hero{padding:32px 16px 26px}.hero h1{font-size:28px}
+  section,.summary,.verdict,footer{padding-left:16px;padding-right:16px}
+  .kpi b{font-size:18px}
+  .card dl{grid-template-columns:1fr}.card dt{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">DAILY COMPANY BRIEF</div>
+    <h1>데일리 기업 분석 브리프</h1>
+    <div class="meta">2026년 12월 4일 (금) · 검색 기준 최근 7일 공고 · 운영 15일째</div>
+  </header>
+
+  <div class="summary">
+    <h2>오늘의 채용 브리핑</h2>
+    <ul>
+      <li>오늘은 새 공고 2건(페이히어, 한국모바일결제)과 원문으로 다시 모집 중을 확인한 공고 4건을 합쳐 6건을 골랐습니다.</li><li>1위는 페이히어 비즈니스 오퍼레이션 매니저입니다. SQL로 데이터를 직접 뽑아 지표를 관리하는 업무라 MS SQL·Python 역량과 운영 기록 관리 경험을 그대로 쓸 수 있고, 마감이 2026.12.09로 닷새 남았습니다.</li><li>한국모바일결제 서비스 운영 매니저는 반복 문의의 원인을 찾아 정책과 대응 프로세스를 고치는 일이라, 반복 이슈를 문서화하고 대응 시간을 20분에서 10분으로 줄인 경험과 가장 가깝습니다.</li><li>핑크패커(12.12), 토스랩 잔디(12.15)는 마감일이 다음 주라 이번 주 안에 순서를 정해 내는 편이 좋습니다.</li><li>검토한 공고 중 상당수가 원티드 &#39;마감된 공고&#39; 표시, 계약직·인턴, 경력 5년 이상 요건으로 빠졌습니다.</li>
+      
+    </ul>
+    <div class="kpis">
+      <div class="kpi"><b>2</b><span>새로 찾은 적합 공고</span></div>
+      <div class="kpi"><b>72</b><span>최고 적합도</span></div>
+      <div class="kpi"><b>12/09</b><span>가장 가까운 마감</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">TABLE</span><h2>채용공고 비교표</h2></div>
+    
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>기업명</th><th>직무</th><th>경력 요건</th><th>적합도</th><th>마감일</th><th>우선순위</th><th>링크</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td>페이히어 <span class="tag urgent">D-5</span></td>
+            <td>비즈니스 오퍼레이션 매니저 (GTM 엔지니어)</td>
+            <td>확인 필요 (원문에 연차 기준 없음)</td>
+            <td><span class="score s-high">71</span></td>
+            <td>2026-12-09</td>
+            <td>1</td>
+            <td><a href="https://freehire.me/jobs/pintekeu-seutateueob-peihieo-bijeuniseu-opeoreisyeon-maenijeo-gtm-enjinieo-ju-peihieo-yms2wt74">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>한국모바일결제</td>
+            <td>서비스 운영 매니저</td>
+            <td>경력 2~8년 (자격요건 &#39;경력 2년 이상&#39;)</td>
+            <td><span class="score s-high">71</span></td>
+            <td>상시채용</td>
+            <td>2</td>
+            <td><a href="https://www.wanted.co.kr/wd/400419">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>헤렌(HERREN) <span class="tag re">재추천</span></td>
+            <td>공비서 B2B 운영 매니저</td>
+            <td>신입~3년</td>
+            <td><span class="score s-high">72</span></td>
+            <td>확인 필요 (조기 마감 가능 안내만 있음)</td>
+            <td>3</td>
+            <td><a href="https://inthiswork.com/archives/412181">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>토스랩(JANDI) <span class="tag re">재추천</span></td>
+            <td>[잔디] Business Operations Manager</td>
+            <td>경력 1~5년</td>
+            <td><span class="score s-high">70</span></td>
+            <td>2026.12.15</td>
+            <td>4</td>
+            <td><a href="https://www.wanted.co.kr/wd/396548">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>핑크패커 <span class="tag re">재추천</span></td>
+            <td>Business Operations Manager</td>
+            <td>경력 2~5년</td>
+            <td><span class="score s-mid">65</span></td>
+            <td>2026.12.12</td>
+            <td>5</td>
+            <td><a href="https://www.wanted.co.kr/wd/398697">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>나라스페이스테크놀로지 <span class="tag re">재추천</span></td>
+            <td>[운영] 서비스 기획자 (경력 1년~5년)</td>
+            <td>경력 1~5년</td>
+            <td><span class="score s-low">54</span></td>
+            <td>채용 시 마감</td>
+            <td>6</td>
+            <td><a href="https://career.rememberapp.co.kr/job/posting/341733">원문</a></td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    <p class="note">적합도 = 직무 경험 40 + 필수 자격 30 + 산업·도메인 20 + 근무 조건 10. 70점 이상 초록, 55~69 노랑, 그 아래 회색.</p>
+  </section>
+
+  
+  <section>
+    <div class="sec-head"><span class="badge">TREND</span><h2>공통 요구 역량</h2></div>
+    <p>오늘 본 운영 공고들은 SQL이나 엑셀로 운영 데이터를 직접 뽑아 지표로 관리하는 능력, 반복 이슈의 원인을 찾아 프로세스를 고치는 경험, 그리고 생성형 AI로 반복 업무를 줄여 본 경험을 공통으로 요구합니다.</p>
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">DETAIL</span><h2>공고별 상세 분석</h2></div>
+    
+    <div class="card">
+      <h3>페이히어 · 비즈니스 오퍼레이션 매니저 (GTM 엔지니어)</h3>
+      <div class="sub">서울 강남구 강남대로 374 · 정규직 (수습 3개월) · 등록 2026-11-09 (프리하이어 표기) / 마감 2026-12-09</div>
+      <div class="bars">
+        <div><b>25/40</b>직무 경험</div>
+        <div><b>21/30</b>필수 자격</div>
+        <div><b>16/20</b>도메인</div>
+        <div><b>9/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>확인 필요 (원문에 연차 기준 없음) · SQL로 데이터를 직접 추출·분석한 경험, AI 도구를 업무에 적용한 경험, 분석 결과를 다른 팀에 설명하고 협업을 이끈 경험. 우대: Pipedrive·Salesforce 등 CRM 운영, n8n·Zapier 자동화, 세일즈 지표 개선. 업무는 세일즈 지표 대시보드 관리, Pipedrive·BigQuery 데이터 파이프라인 운영, 사업 라인별 성공 지표 설계. 포트폴리오 필수</dd>
+        <dt>맞는 역량</dt><dd>SQL(MS SQL)·Python 활용 역량 / 약 11개월간 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 데이터 관리 경험 / 생성형 AI로 코드·논문 리뷰와 자료 요약을 하며 새 툴을 빠르게 익힌 경험</dd>
+        <dt>우선순위</dt><dd>1순위 · 최근 7일 추천에 없던 새 공고 중 데이터 지표 관리 비중이 가장 커 프로필의 SQL·데이터 정리 경험과 바로 연결되고, 마감이 2026.12.09로 가장 빠릅니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원문에 &#39;Apply&#39; 버튼과 모집 부문 &#39;지원하기&#39; 표시, 마감일 2026-12-09, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://freehire.me/jobs/pintekeu-seutateueob-peihieo-bijeuniseu-opeoreisyeon-maenijeo-gtm-enjinieo-ju-peihieo-yms2wt74">https://freehire.me/jobs/pintekeu-seutateueob-peihieo-bijeuniseu-opeoreisyeon-maenijeo-gtm-enjinieo-ju-peihieo-yms2wt74</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>한국모바일결제 · 서비스 운영 매니저</h3>
+      <div class="sub">서울 강남구 선릉로 428 · 확인 필요 · 등록 확인 필요 / 마감 상시채용</div>
+      <div class="bars">
+        <div><b>30/40</b>직무 경험</div>
+        <div><b>20/30</b>필수 자격</div>
+        <div><b>13/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~8년 (자격요건 &#39;경력 2년 이상&#39;) · 서비스 운영·고객 지원·운영 기획 경력 2년 이상, 데이터 기반으로 문제를 구조화하고 개선안을 제안하는 능력, 유관 부서 협업. 업무는 고객·가맹점 문의를 분석해 반복 이슈의 원인을 찾고 정책·대응 프로세스 개선, 화면·안내 문구 개선, 운영 자동화 도구 구축</dd>
+        <dt>맞는 역량</dt><dd>반복 이슈를 문서로 정리하고 원인 파악이 가능한 이슈는 해결 방안까지 정리한 경험 / 선조치 이슈와 보고 이슈를 나눠 대응 시간을 20분에서 10분으로 줄인 프로세스 개선 경험 / 운영툴 불편 사항을 취합해 다음 프로젝트 개선안으로 협력사에 전달한 경험</dd>
+        <dt>우선순위</dt><dd>2순위 · 업무 내용이 반복 이슈 원인 분석과 대응 프로세스 개선이라 직무 일치도는 가장 높지만, 결제 서비스 운영 경력이 없어 자격 점수를 낮게 줬습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문 마감일 &#39;상시채용&#39; 표기, &#39;마감된 공고&#39; 안내 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/400419">https://www.wanted.co.kr/wd/400419</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>헤렌(HERREN) · 공비서 B2B 운영 매니저</h3>
+      <div class="sub">서울 성동구 서울숲 SK V1 Tower · 정규직 · 등록 확인 필요 (인디스워크 게시 2026-10-27) / 마감 확인 필요 (조기 마감 가능 안내만 있음)</div>
+      <div class="bars">
+        <div><b>30/40</b>직무 경험</div>
+        <div><b>24/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>신입~3년 · AI 도구 업무 활용 경험, 커뮤니케이션·문제 해결 역량. 업무는 Claude·ChatGPT로 운영 업무 효율화·자동화, 예약금·단체 메시지 등 주요 기능 사용률 관리. 우대: AI 기반 자동화, B2B SaaS 운영, 뷰티·샵 운영 이해, 데이터 기반 성과 분석</dd>
+        <dt>맞는 역량</dt><dd>선조치 가능한 이슈와 보고가 필요한 이슈를 나눠 대응 시간을 20분에서 10분으로 줄인 운영 개선 경험 / 생성형 AI로 자료 요약·코드 리뷰를 하며 새 도구를 빠르게 익힌 경험 / 운영툴 불편 사항을 취합해 다음 프로젝트 개선안으로 전달한 사용자 관점 개선 경험</dd>
+        <dt>우선순위</dt><dd>3순위 · 경력 요건 신입~3년이 정확히 맞고 적합도도 높지만, 최근 추천에 여러 번 올랐던 공고라 새 공고 뒤에 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 인디스워크 원문에 &#39;지원하러 가기&#39; 버튼 있음, 마감·비공개 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://inthiswork.com/archives/412181">https://inthiswork.com/archives/412181</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>토스랩(JANDI) · [잔디] Business Operations Manager</h3>
+      <div class="sub">서울 강남구 봉은사로 524 · 확인 필요 · 등록 확인 필요 / 마감 2026.12.15</div>
+      <div class="bars">
+        <div><b>28/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>12/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 · 구글 시트·엑셀 활용, IT/B2B 환경 운영·CS·영업지원 경력, AI 결과물 검증 경험 또는 관심. 업무는 국내외 이용료 청구·수금·매출 정산, 계약 현황 정리, 고객 채팅·원격 응대</dd>
+        <dt>맞는 역량</dt><dd>11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 데이터 정리 경험 / 반복 이슈를 문서화하고 대응 매뉴얼을 만든 프로세스 개선 경험 / 생성형 AI로 새 툴과 기술을 빠르게 습득한 경험</dd>
+        <dt>우선순위</dt><dd>4순위 · 경력 요건과 운영·정산·AI 업무 구성이 고르게 맞고 마감일 2026.12.15가 정해져 있습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 마감일 2026.12.15 표기, &#39;마감된 공고&#39; 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/396548">https://www.wanted.co.kr/wd/396548</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>핑크패커 · Business Operations Manager</h3>
+      <div class="sub">서울 종로구 동숭길 122-6 · 확인 필요 · 등록 확인 필요 / 마감 2026.12.12</div>
+      <div class="bars">
+        <div><b>26/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>9/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~5년 · 여러 업무와 마감을 동시에 관리한 경험, 문서·숫자·데이터 정확 처리, 외부 기관·파트너 커뮤니케이션. 업무는 TIPS·정부 R&amp;D 과제 일정·집행·증빙·보고·정산, 한국 본사 비용·계약·행정·외부 업체 관리</dd>
+        <dt>맞는 역량</dt><dd>매 교신 내용과 이슈를 Daily Report로 공유하고 운영 기록을 월 단위로 관리한 문서·데이터 관리 경험 / 협력사 자료 요청을 보통 3일 안에 정리해 전달한 외부 협력 경험 / 처음 접한 위성 관제 업무를 빠르게 익혀 매뉴얼로 운영 기준을 만든 경험</dd>
+        <dt>우선순위</dt><dd>5순위 · 일정·증빙·보고를 정확히 챙기는 업무가 관제 운영의 기록·보고 습관과 이어지지만, 정부 R&amp;D 정산 실무가 프로필에 없어 뒤에 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 마감일 2026.12.12 표기, &#39;마감된 공고&#39; 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/398697">https://www.wanted.co.kr/wd/398697</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>나라스페이스테크놀로지 · [운영] 서비스 기획자 (경력 1년~5년)</h3>
+      <div class="sub">서울 영등포구 국회대로 632 · 확인 필요 (시용기간 3개월 안내) · 등록 확인 필요 / 마감 채용 시 마감</div>
+      <div class="bars">
+        <div><b>14/40</b>직무 경험</div>
+        <div><b>12/30</b>필수 자격</div>
+        <div><b>20/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 · Web·백오피스 기획 경력, IA·플로우차트·기능정의서 등 기획 문서 작성, 프로젝트 매니징. 우대: 우주·위성 도메인 경험, 영어</dd>
+        <dt>맞는 역량</dt><dd>위성 지상국 24시간 관제 운영 경험(우대 도메인) / 운영툴 불편 사항을 취합해 개선안으로 전달한 경험 / 민원인 질의 흐름을 설계한 지식그래프 챗봇 연구(KCI 1저자)</dd>
+        <dt>우선순위</dt><dd>6순위 · 우주·위성 도메인은 정확히 맞지만 웹·백오피스 화면 기획 실무가 필수라 직무 일치도가 낮습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 리멤버 원문 하단에 &#39;간편 지원하기&#39; 버튼 있음, &#39;마감된 공고&#39; 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://career.rememberapp.co.kr/job/posting/341733">https://career.rememberapp.co.kr/job/posting/341733</a></dd>
+      </dl>
+    </div>
+    
+  </section>
+
+  
+  <section class="top">
+    <div class="sec-head"><span class="badge">TOP 3</span><h2>오늘의 추천 TOP 3</h2></div>
+    
+    <div class="card">
+      <h3><span class="rank">1</span>페이히어 · 비즈니스 오퍼레이션 매니저 (GTM 엔지니어)</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>마감이 2026.12.09로 가장 빠르고, SQL로 데이터를 뽑아 지표를 설계·관리하는 업무라 석사 과정의 데이터 역량과 운영 기록 관리 경험을 함께 보여줄 수 있는 자리입니다.</dd>
+        <dt>이력서 강조점</dt><dd>11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 경험과 SQL(MS SQL)·Python 활용 역량</dd>
+        <dt>포트폴리오</dt><dd>운영 기록을 월 단위로 정리한 데이터 관리 사례와 지식그래프 기반 챗봇 연구(KCI 1저자)</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">2</span>한국모바일결제 · 서비스 운영 매니저</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>반복 문의의 원인을 찾아 정책과 대응 프로세스를 고치는 업무가 프로필의 대표 성과(대응 시간 20분→10분)와 가장 직접적으로 겹칩니다.</dd>
+        <dt>이력서 강조점</dt><dd>선조치·보고 이슈를 나눈 매뉴얼로 대응 시간을 절반으로 줄인 경험과 반복 이슈 문서화</dd>
+        <dt>포트폴리오</dt><dd>이슈 대응 매뉴얼 제작 과정과 반복 이슈 정리 문서</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">3</span>헤렌(HERREN) · 공비서 B2B 운영 매니저</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>경력 요건 신입~3년이 정확히 맞고, AI로 운영 업무를 자동화하는 업무 비중이 커 생성형 AI 활용 경험을 살릴 수 있습니다.</dd>
+        <dt>이력서 강조점</dt><dd>운영 이슈 대응 매뉴얼로 대응 시간을 줄인 경험과 생성형 AI 활용 학습 경험</dd>
+        <dt>포트폴리오</dt><dd>이슈 대응 매뉴얼과 운영툴 개선안 취합 사례</dd>
+      </dl>
+    </div>
+    
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">TODO</span><h2>오늘 해야 할 액션 3가지</h2></div>
+    <ol class="actions">
+      <li>오늘 페이히어 지원서를 낸다. 포트폴리오가 필수이므로 운영 기록 월간 관리 사례와 챗봇 연구를 PDF 한 파일로 묶는다.</li><li>한국모바일결제 지원용 이력서에서 &#39;반복 이슈 문서화 → 매뉴얼 → 대응 시간 20분→10분&#39; 흐름을 첫 항목으로 올린다.</li><li>핑크패커(12.12)와 토스랩 잔디(12.15) 중 이번 주말까지 낼 곳 하나를 정하고 마감일을 달력에 적는다.</li>
+    </ol>
+  </section>
+
+  <div class="verdict">
+    <h2>오늘의 한 줄 결론</h2>
+    <p>오늘 한 곳만 지원한다면 페이히어 비즈니스 오퍼레이션 매니저입니다. 마감이 2026.12.09로 가장 빠르고, SQL로 지표를 직접 다루는 업무라 데이터 역량과 운영 경험을 함께 보여줄 수 있습니다.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">SOURCE</span><h2>출처</h2></div>
+    <ul class="sources">
+      <li><a href="https://freehire.me/jobs/pintekeu-seutateueob-peihieo-bijeuniseu-opeoreisyeon-maenijeo-gtm-enjinieo-ju-peihieo-yms2wt74">페이히어 비즈니스 오퍼레이션 매니저 (GTM 엔지니어)</a></li><li><a href="https://www.wanted.co.kr/wd/400419">한국모바일결제 서비스 운영 매니저</a></li><li><a href="https://inthiswork.com/archives/412181">헤렌(HERREN) 공비서 B2B 운영 매니저</a></li><li><a href="https://www.wanted.co.kr/wd/396548">토스랩(JANDI) [잔디] Business Operations Manager</a></li><li><a href="https://www.wanted.co.kr/wd/398697">핑크패커 Business Operations Manager</a></li><li><a href="https://career.rememberapp.co.kr/job/posting/341733">나라스페이스테크놀로지 [운영] 서비스 기획자 (경력 1년~5년)</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="badge">OPS</span><h2>운영 지표</h2></div>
+    <p class="note">2026.11.20부터 매일 운영 중 · 누적 15일</p>
+    <p class="note">오늘 검색 15회 · 원문 확인 23건 · 검토 후 제외 10건 · 추천 6건</p>
+    
+    <p class="note">제외한 공고: 브릿지웍스 캐시모어 CEO Staff, 벙커키즈 [위프] Operation Manager, 러닝포인트 서비스 운영 매니저, 헤렌 [공비서] CX 매니저(원티드 원문 &#39;마감된 공고&#39; 표시) / 텔레픽스 [SW개발팀] 웹서비스 기획자(리멤버 원문 &#39;마감된 공고&#39; 표시, 경력 3년 이상) / 더파운더즈 [CEO Staff] RA 전략기획 전환형 인턴(인턴, 인디스워크 &#39;마감된 공고 혹은 비공개&#39; 표시) / G마켓 영업 관리/전략 기획 운영 매니저, 버킷플레이스 커머스 사업 운영 매니저(원문 마감 표시) / 로트박스 운영 매니저(마감일 2026.05.06 경과) / IBK투자증권 단기계약직, 인티그레이션 운영 매니저(계약직) / 아이샵케어 사업 운영 매니저(경력 5년 이상), 패스트파이브 사업기획·운영 매니저(경력 3년 이상, 제휴·입점 영업 경력 필수로 적합도 50점 미만) / 헤렌 [공비서] 뷰티 상품기획 BM 리더(뷰티 BM 경력 3년 이상 필수), 블리몽키즈 풀필먼트 운영 담당자(물류·3PL 운영 경력 필수) / 헤렌 [브랜다즈] CX 매니저, NIT Service HR운영 담당자(희망 직무 불일치) / 원티드 7건·더팀스 1건·리멤버 1건(원문 페이지 열기 실패)</p>
+    
+    
+    <p class="note">지난 리포트:
+      <a href="../archive/2026-12-04.html">12-04</a> · <a href="../archive/2026-12-03.html">12-03</a> · <a href="../archive/2026-12-02.html">12-02</a> · <a href="../archive/2026-12-01.html">12-01</a> · <a href="../archive/2026-11-30.html">11-30</a> · <a href="../archive/2026-11-29.html">11-29</a> · <a href="../archive/2026-11-28.html">11-28</a> · <a href="../archive/2026-11-27.html">11-27</a> · <a href="../archive/2026-11-26.html">11-26</a> · <a href="../archive/2026-11-25.html">11-25</a> · <a href="../archive/2026-11-24.html">11-24</a> · <a href="../archive/2026-11-23.html">11-23</a> · <a href="../archive/2026-11-22.html">11-22</a> · <a href="../archive/2026-11-21.html">11-21</a>
+    </p>
+    
+  </section>
+
+  <footer>Claude 예약 작업이 공고를 분석하고, GitHub Actions가 매일 자동으로 만든 페이지예요. 생성 2026-12-04 09:01 KST</footer>
+</div>
+</body>
+</html>
