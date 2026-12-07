@@ -1,5 +1,72 @@
 [
   {
+    "date": "2026-12-07",
+    "ops": {
+      "searches": 18,
+      "fetched": 24,
+      "excluded": [
+        "리디 글로벌 자유연재 플랫폼 운영 매니저(원티드 원문 '해당 공고는 마감된 공고입니다', 경력 3년 이상·네이티브 영어)",
+        "김캐디 사업 운영 매니저(원티드 원문 '해당 공고는 마감된 공고입니다')",
+        "쥬비스다이어트 IT 서비스기획자, 아이비커리어 잡매니저(사람인 원문 '접수마감'), 미리디 Recruiting Business Partner(마감일 2026.11.13 경과)",
+        "웍스피어 사업개발(계약직 6개월, 마감 표시)",
+        "리멤버앤컴퍼니 리드젠사업 운영 PM(리멤버 원문 '마감된 공고'), 비누랩스 Operations Manager(마감일 2026.10.17 경과)",
+        "휴머스온 전략기획 담당자(경력 5년 이상), 트릿지 Business Operations Manager(경력 5년 이상), 잡플래닛 Sales Manager(경력 5년 이상, 희망 직무 불일치)",
+        "리멤버앤컴퍼니 B2B Sales Solution 영업 담당자(B2B 영업 3년 이상 필수, 희망 직무 불일치)",
+        "핀브릿지 서비스 PM(앱/웹 기획 경력 3년 이상과 기획 포트폴리오 필수)",
+        "패스트파이브 사업기획·운영 매니저(제휴·입점 영업 또는 파트너 운영 경력 3년 이상 필수로 적합도 50점 미만)",
+        "하이앤드 사업운영 매니저(본문 직무가 법인장, 경력 3년 이상, 업무 내용 미기재)",
+        "에스유엠 사업 운영 관리(근무지 경기 시흥)",
+        "토스 DataOps Manager, 토스씨엑스 Operations Manager(인재풀)(오늘 열린 원문이 10월 저장본뿐이라 모집 중 여부 확인 불가)",
+        "토스뱅크 Product Operations Manager(Ads), 토스 Product Operations Manager, 헤렌 공비서 B2B 운영 매니저, 팀스파르타 B2G 사업 운영 매니저(오늘 원문 열기 실패)",
+        "캐치 6건, 원티드 2건, 사람인 1건, seoulstart 1건(원문 페이지 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "글로벌에이디",
+        "title": "[신입/주니어] 플랫폼 기획 & 사업운영 매니저",
+        "total": 66,
+        "deadline_text": "2027-01-29 (접수기간 2026-11-30 ~ 2027-01-29)",
+        "url": "https://freehire.me/jobs/sinib-junieo-peulraespom-gihoeg-amp-saeobunyeong-maenijeo-jusighoesageulrobeoleidi-bi45mj4m"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 71,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "토스랩(JANDI)",
+        "title": "[잔디] Business Operations Manager",
+        "total": 70,
+        "deadline_text": "2026.12.15",
+        "url": "https://www.wanted.co.kr/wd/396548"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager (TIPS·R&D Operations)",
+        "total": 65,
+        "deadline_text": "2026-12-17",
+        "url": "https://freehire.me/jobs/business-operations-manager-tips-r-d-operations-ju-pingkeupaekeo-7atkinpe"
+      },
+      {
+        "company": "리멤버앤컴퍼니",
+        "title": "커뮤니티 Growth Manager",
+        "total": 64,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/368625"
+      },
+      {
+        "company": "에스엠이솔루션",
+        "title": "운영매니저 (신입·경력)",
+        "total": 57,
+        "deadline_text": "2026-12-30",
+        "url": "https://freehire.me/jobs/eseuemisolrusyeon-unyeongtimjanggwa-hamgge-ilhal-unyeongmaenijeo-caeyong-sinib-gyeongryeog-ju-eseuemisolrusyeon-4say2tyx"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "ops": {
       "searches": 23,
