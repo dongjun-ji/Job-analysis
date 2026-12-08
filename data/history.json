@@ -1,5 +1,53 @@
 [
   {
+    "date": "2026-12-08",
+    "ops": {
+      "searches": 23,
+      "fetched": 23,
+      "excluded": [
+        "한국모바일결제 서비스 운영 매니저, 팀스파르타 B2B 사업 운영 매니저(AX 교육사업)(원티드 원문에 '상시채용' 표기뿐이라 지원 가능 근거 불충분)",
+        "리멤버앤컴퍼니 커뮤니티 Growth Manager(링커리어 원문의 D-day·모집인원 표기가 맞지 않아 모집 상태 확인 불가)",
+        "글로벌에이디 플랫폼 기획 & 사업운영 매니저(오늘 원문 열기 실패)",
+        "인코리아 프로페셔널 전략기획 주니어급(전략 컨설팅·PE·IB 등 유관 경력 2년 이상 필수), 매이드 전략기획담당(경력 8년 이상), 비누랩스 Senior Operations Manager(경력 5년 이상, 마감일 2026.10.17 경과)",
+        "에이치제이웨이브 신규 브랜드 사업운영 매니저(경력 3년 이상, 브랜드MD·마케팅 직무로 희망 직무 불일치)",
+        "에치엠엘리베이터 사업운영(해외), 스마트쿱 사업기획 및 사업관리, 피씨엔 사업관리 파트, 미트박스 사업기획, 채널5코리아 플랫폼 운영 매니저, 에이치알메이트 사업기획(원문에 업무 내용·자격요건이 없어 평가 불가)",
+        "화이트스캔 IT 사업기획/관리(마감일 2026-12-07 경과), 하츠 경영기획(원문 '마감된 공고' 표시), 키아컴퍼니 사업관리팀(원문 '지원 마감'), 더크리스피 Corporate Operations Manager(마감일 2026.11.29 경과)",
+        "버핏서울 영업기획 매니저(원문이 2026-09-27 저장본뿐이라 모집 중 여부 확인 불가), 가온칩스 HR 담당자(희망 직무 불일치)",
+        "캐치 3건, 원티드 1건, 리멤버 1건(원문 페이지 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "대영모빌리티",
+        "title": "2026년 하반기 운영사업관리팀 공개채용 (경력무관)",
+        "total": 64,
+        "deadline_text": "2027-01-10 (접수기간 2026-11-25 ~ 2027-01-10)",
+        "url": "https://freehire.me/jobs/2026nyeon-habangi-unyeongsaeobgwanritim-gonggaecaeyong-gyeongryeogmugwan-ju-daeyeongmobilriti-q2h723kl"
+      },
+      {
+        "company": "토스랩(JANDI)",
+        "title": "[잔디] Business Operations Manager",
+        "total": 70,
+        "deadline_text": "2026.12.15",
+        "url": "https://www.wanted.co.kr/wd/396548"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "에스엠이솔루션",
+        "title": "운영팀장과 함께 일할 운영매니저 (신입·경력)",
+        "total": 57,
+        "deadline_text": "2026-12-30",
+        "url": "https://freehire.me/jobs/eseuemisolrusyeon-unyeongtimjanggwa-hamgge-ilhal-unyeongmaenijeo-caeyong-sinib-gyeongryeog-ju-eseuemisolrusyeon-4say2tyx"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "ops": {
       "searches": 18,
