@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>데일리 기업 분석 브리프 · 2026년 12월 9일 (수)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f1ec; --paper:#ffffff; --ink:#1a1d24; --muted:#6b7080; --line:#e6e2d9;
+  --hero:#121826; --hero-ink:#ffffff; --hero-sub:#b9c0cf;
+  --accent:#e8501f; --accent-ink:#ffffff; --sum-bg:#fdf4ea; --sum-line:#f3d9bd; --sum-title:#c2410c;
+  --good:#1f7a4d; --good-bg:#e5f4ec; --mid:#9a6700; --mid-bg:#fbf1d6; --low:#8a8f9c; --low-bg:#eef0f3;
+  --warn:#b42318; --warn-bg:#fde8e6; --link:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+    --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+    --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+    --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+    --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+  --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+  --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+  --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+  --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--link);word-break:break-all}
+.hero{background:var(--hero);color:var(--hero-ink);padding:40px 24px 32px}
+.eyebrow{letter-spacing:.14em;font-size:13px;color:var(--hero-sub);font-weight:500}
+.hero h1{margin:8px 0 10px;font-size:34px;font-weight:900;line-height:1.2}
+.hero .meta{color:var(--hero-sub);font-size:15px}
+.summary{background:var(--sum-bg);border-bottom:2px solid var(--sum-line);padding:24px}
+.summary h2{color:var(--sum-title);font-size:19px;margin:0 0 10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.kpi{background:var(--paper);border:1px solid var(--sum-line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-weight:900}
+.kpi span{font-size:12px;color:var(--muted)}
+section{padding:28px 24px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.badge{background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.sec-head h2{margin:0;font-size:22px;font-weight:900}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.score{display:inline-block;font-weight:900;padding:2px 9px;border-radius:8px;white-space:nowrap}
+.s-high{color:var(--good);background:var(--good-bg)}
+.s-mid{color:var(--mid);background:var(--mid-bg)}
+.s-low{color:var(--low);background:var(--low-bg)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--low-bg);color:var(--muted);margin-left:4px;white-space:nowrap}
+.tag.re{background:var(--mid-bg);color:var(--mid)}
+.tag.urgent{background:var(--warn-bg);color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px;font-size:12px;color:var(--muted)}
+.bars div b{display:block;color:var(--ink);font-size:15px}
+.rank{font-size:40px;font-weight:900;color:var(--accent);line-height:1;margin-right:6px}
+.top h3{display:flex;align-items:baseline}
+.quote{border-left:4px solid var(--accent);background:var(--sum-bg);padding:12px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:15px}
+ol.actions{padding-left:20px;margin:0}
+ol.actions li{margin:10px 0}
+.verdict{background:var(--hero);color:var(--hero-ink);padding:28px 24px}
+.verdict h2{margin:0 0 8px;font-size:15px;color:var(--hero-sub);letter-spacing:.08em;font-weight:500}
+.verdict p{margin:0;font-size:19px;font-weight:700;line-height:1.6}
+.note{font-size:13px;color:var(--muted)}
+.sources{font-size:13px}
+.sources li{margin:4px 0}
+footer{padding:20px 24px 40px;font-size:12px;color:var(--muted)}
+@media (max-width:480px){
+  .hero{padding:32px 16px 26px}.hero h1{font-size:28px}
+  section,.summary,.verdict,footer{padding-left:16px;padding-right:16px}
+  .kpi b{font-size:18px}
+  .card dl{grid-template-columns:1fr}.card dt{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">DAILY COMPANY BRIEF</div>
+    <h1>데일리 기업 분석 브리프</h1>
+    <div class="meta">2026년 12월 9일 (수) · 검색 기준 최근 7일 공고 · 운영 20일째</div>
+  </header>
+
+  <div class="summary">
+    <h2>오늘의 채용 브리핑</h2>
+    <ul>
+      <li>오늘은 원문을 직접 열어 모집 중임을 확인한 공고 4건을 추천합니다. 새 공고가 2건, 최근 추천했던 공고를 오늘 원문으로 다시 확인한 것이 2건입니다.</li><li>1순위는 새로 찾은 뉴디어(클리어디어) 사업운영 매니저/CEO Staff입니다. 경력 1~5년 정규직이고, 부서 TF에 들어가 병목을 찾고 매출·광고·재고 데이터를 정리해 지표를 설계하는 일이라 반복 이슈의 원인을 찾아 대응 기준을 만든 경험이 그대로 이어집니다.</li><li>적합도 점수만 보면 잔디 Business Operations Manager가 여전히 가장 높고, 마감이 2026.12.15로 6일 남았습니다.</li><li>새 공고인 엔라이튼 운영 담당자(주니어)도 마감이 2026.12.15입니다. 다만 B2B 계약·정산 경력 2년 이상을 요구해 점수가 낮게 나왔습니다.</li><li>대영모빌리티, 에스엠이솔루션, 글로벌에이디 등 어제까지 추천한 공고 일부는 오늘 원문을 새로 열지 못했거나 며칠 전 저장본만 열려 모집 중 여부를 확인하지 못해 뺐습니다.</li>
+      
+    </ul>
+    <div class="kpis">
+      <div class="kpi"><b>2</b><span>새로 찾은 적합 공고</span></div>
+      <div class="kpi"><b>70</b><span>최고 적합도</span></div>
+      <div class="kpi"><b>12/15</b><span>가장 가까운 마감</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">TABLE</span><h2>채용공고 비교표</h2></div>
+    
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>기업명</th><th>직무</th><th>경력 요건</th><th>적합도</th><th>마감일</th><th>우선순위</th><th>링크</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td>뉴디어(Newdea)</td>
+            <td>[클리어디어] 사업운영 매니저/CEO Staff</td>
+            <td>경력 1~5년</td>
+            <td><span class="score s-mid">62</span></td>
+            <td>Apply by 2026-12-31</td>
+            <td>1</td>
+            <td><a href="https://freehire.me/jobs/keulrieodieo-saeobunyeong-maenijeo-ceo-staff-ju-nyudieo-newdea-yfu7wtlt">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>토스랩(JANDI) <span class="tag re">재추천</span> <span class="tag urgent">D-6</span></td>
+            <td>[잔디] Business Operations Manager</td>
+            <td>경력 1~5년</td>
+            <td><span class="score s-high">70</span></td>
+            <td>2026.12.15</td>
+            <td>2</td>
+            <td><a href="https://www.wanted.co.kr/wd/396548">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>핑크패커 <span class="tag re">재추천</span></td>
+            <td>Business Operations Manager</td>
+            <td>경력 2~5년</td>
+            <td><span class="score s-mid">65</span></td>
+            <td>2026.12.31</td>
+            <td>3</td>
+            <td><a href="https://www.wanted.co.kr/wd/398697">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>엔라이튼 <span class="tag urgent">D-6</span></td>
+            <td>운영 담당자 (주니어)</td>
+            <td>경력 2~7년</td>
+            <td><span class="score s-low">54</span></td>
+            <td>2026.12.15</td>
+            <td>4</td>
+            <td><a href="https://www.wanted.co.kr/wd/393206">원문</a></td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    <p class="note">적합도 = 직무 경험 40 + 필수 자격 30 + 산업·도메인 20 + 근무 조건 10. 70점 이상 초록, 55~69 노랑, 그 아래 회색.</p>
+  </section>
+
+  
+  <section>
+    <div class="sec-head"><span class="badge">TREND</span><h2>공통 요구 역량</h2></div>
+    <p>오늘 본 운영 공고는 정산·계약·매출 같은 숫자를 구글 시트나 엑셀로 정확히 다루는 능력을 공통으로 요구했습니다. 여러 부서와 외부 파트너 사이에서 병목을 찾아 프로세스를 고치는 경험, 생성형 AI를 업무에 쓰는 습관도 반복해서 나왔습니다.</p>
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">DETAIL</span><h2>공고별 상세 분석</h2></div>
+    
+    <div class="card">
+      <h3>뉴디어(Newdea) · [클리어디어] 사업운영 매니저/CEO Staff</h3>
+      <div class="sub">서울 성동구 성수일로12길 26 (서울숲코리아IT센터) 4층 · 정규직 (수습 2개월) · 등록 2026-12-08 / 마감 Apply by 2026-12-31</div>
+      <div class="bars">
+        <div><b>24/40</b>직무 경험</div>
+        <div><b>17/30</b>필수 자격</div>
+        <div><b>12/20</b>도메인</div>
+        <div><b>9/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 · 마케팅·영업·SCM 등 직무 TF에 참여해 병목 파악, 채널별 퍼널·핵심 지표 설계, 매출·광고·재고 데이터 정리·분석, 신제품 런칭 등 프로젝트 실행. 커머스 채널·매출·마진 이해, 생성형 AI 일상 활용, 구글 시트·엑셀 데이터 정리. 지원 시 AI 활용 사례 1개 제출</dd>
+        <dt>맞는 역량</dt><dd>대응이 늦어지는 원인을 찾아 매뉴얼 틀을 만들고 대응 시간을 20분에서 10분으로 줄인 경험 / 약 11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 경험 / 생성형 AI로 코드·논문 리뷰와 자료 요약을 하며 새 툴을 빠르게 익힌 경험</dd>
+        <dt>우선순위</dt><dd>1순위 · 최근 7일 추천 기록에 없는 새 공고 중 적합도가 가장 높고, 병목을 찾아 지표와 프로세스를 고치는 업무가 프로필의 문제정의 경험과 가장 가깝습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 freehire 원문(실시간)에 &#39;Apply&#39; 버튼과 &#39;Apply by 2026-12-31&#39; 표기, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://freehire.me/jobs/keulrieodieo-saeobunyeong-maenijeo-ceo-staff-ju-nyudieo-newdea-yfu7wtlt">https://freehire.me/jobs/keulrieodieo-saeobunyeong-maenijeo-ceo-staff-ju-nyudieo-newdea-yfu7wtlt</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>토스랩(JANDI) · [잔디] Business Operations Manager</h3>
+      <div class="sub">서울 강남구 봉은사로 524 (스파크플러스) · 확인 필요 · 등록 확인 필요 / 마감 2026.12.15</div>
+      <div class="bars">
+        <div><b>26/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>14/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 · 이용료 청구·수금·매출 정산(바우처 정산 포함), 계약 현황과 영업파트너 정산 관리, 고객 응대와 개선 과제, AI 도구로 업무 자동화. 구글 시트·엑셀 활용, IT/B2B 운영·CS·영업지원 경력</dd>
+        <dt>맞는 역량</dt><dd>반복 이슈를 문서로 정리하고 대응 기준을 만들어 대응 시간을 절반으로 줄인 경험 / 운영 기록과 Daily Report를 엑셀로 정리해 공유한 경험 / 생성형 AI로 자료 요약·코드 리뷰를 하며 새 툴을 빠르게 익힌 경험</dd>
+        <dt>우선순위</dt><dd>2순위 · 오늘 공고 중 적합도 점수가 가장 높고 마감이 2026.12.15로 6일 남아 이번 주 안에 지원해야 합니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 &#39;마감일 2026.12.15&#39;(D-6) 표기, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/396548">https://www.wanted.co.kr/wd/396548</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>핑크패커 · Business Operations Manager</h3>
+      <div class="sub">서울 종로구 동숭길 122-6 · 확인 필요 · 등록 확인 필요 / 마감 2026.12.31</div>
+      <div class="bars">
+        <div><b>24/40</b>직무 경험</div>
+        <div><b>20/30</b>필수 자격</div>
+        <div><b>13/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~5년 · TIPS·정부 R&amp;D 과제의 일정·집행·증빙·정산 관리, 한국 HQ 비용·계약·외부 Vendor 관리, 데이터 취합 지원, People Ops 지원. 여러 마감 동시 관리 경험, 문서·숫자 정확성, 외부 기관 커뮤니케이션</dd>
+        <dt>맞는 역량</dt><dd>협력사 자료 요청을 보통 3일 안에 정리해 전달한 경험 / 사업 종료 5개월 전부터 운영 기록을 엑셀로 정리해 공유한 경험 / 운영툴 불편 사항을 취합해 협력사에 개선안으로 전달한 경험</dd>
+        <dt>우선순위</dt><dd>3순위 · 정부 과제 일정·보고 관리가 위성 운영 사업의 자료 정리·보고 경험과 가깝고, 마감까지 3주 넘게 남아 잔디 다음으로 준비해도 됩니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 &#39;마감일 2026.12.31&#39;(D-22) 표기, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/398697">https://www.wanted.co.kr/wd/398697</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>엔라이튼 · 운영 담당자 (주니어)</h3>
+      <div class="sub">서울 송파구 올림픽로 289, 7층 · 확인 필요 · 등록 확인 필요 / 마감 2026.12.15</div>
+      <div class="bars">
+        <div><b>20/40</b>직무 경험</div>
+        <div><b>14/30</b>필수 자격</div>
+        <div><b>12/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~7년 · 계약·운영 프로세스 관리, 파트너·고객 정산과 세금계산서 발행, 주요 고객·파트너 이슈 대응, 어드민 개선 기획. B2B 고객·계약 관리 2년 이상, 정산 운영 경험, 프로세스 문제를 찾아 개선한 경험, 엑셀·구글 시트로 대량 정산 데이터 처리</dd>
+        <dt>맞는 역량</dt><dd>반복 이슈의 원인을 찾아 해결 방안까지 문서로 정리한 경험 / 운영툴 불편 사항을 취합해 협력사에 개선안으로 전달한 경험</dd>
+        <dt>우선순위</dt><dd>4순위 · 새 공고이고 프로세스 개선 업무는 맞지만, B2B 계약·정산 실무 경력을 필수로 요구해 4순위로 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 &#39;마감일 2026.12.15&#39;(D-6) 표기, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/393206">https://www.wanted.co.kr/wd/393206</a></dd>
+      </dl>
+    </div>
+    
+  </section>
+
+  
+  <section class="top">
+    <div class="sec-head"><span class="badge">TOP 3</span><h2>오늘의 추천 TOP 3</h2></div>
+    
+    <div class="card">
+      <h3><span class="rank">1</span>뉴디어(Newdea) · [클리어디어] 사업운영 매니저/CEO Staff</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>오늘 새로 확인한 공고 중 업무가 가장 잘 맞습니다. 여러 팀의 병목을 찾아 지표와 프로세스로 정리하는 일이라, 대응이 늦어지는 원인을 찾아 기준을 만든 경험을 그대로 보여줄 수 있습니다. 실시간 원문에서 지원 버튼을 확인했고 마감은 2026-12-31입니다.</dd>
+        <dt>이력서 강조점</dt><dd>선조치 이슈와 보고 이슈를 나눈 매뉴얼로 대응 시간을 20분에서 10분으로 줄인 경험</dd>
+        <dt>포트폴리오</dt><dd>생성형 AI로 자료 요약·코드 리뷰를 하며 업무에 적용한 사례(지원서에 AI 활용 사례 1개 제출 필요)</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">2</span>토스랩(JANDI) · [잔디] Business Operations Manager</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>적합도 점수가 가장 높고 마감이 2026.12.15로 가장 급합니다. 정산·고객 응대·개선 과제를 함께 맡는 구조라 운영 문제를 정리해 개선안을 낸 경험을 보여주기 좋습니다.</dd>
+        <dt>이력서 강조점</dt><dd>반복 이슈를 문서화하고 대응 기준을 만들어 대응 시간을 절반으로 줄인 경험</dd>
+        <dt>포트폴리오</dt><dd>약 11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리한 데이터 정리 사례</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">3</span>핑크패커 · Business Operations Manager</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>정부 과제 일정·증빙·보고를 관리하는 일이라 위성 운영 사업에서 협력사 자료를 기한 안에 정리해 넘기던 경험과 맞닿아 있습니다.</dd>
+        <dt>이력서 강조점</dt><dd>협력사 자료 요청을 3일 안에 정리해 전달하고 야간·휴일 특이사항을 따로 공유한 경험</dd>
+        <dt>포트폴리오</dt><dd>Daily Report와 월 단위 운영 기록 정리 사례</dd>
+      </dl>
+    </div>
+    
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">TODO</span><h2>오늘 해야 할 액션 3가지</h2></div>
+    <ol class="actions">
+      <li>오늘 저녁까지 잔디 Business Operations Manager 지원서를 제출한다(마감 2026.12.15). 이력서 첫 경력 항목에 대응 시간 20분 → 10분 수치를 올린다.</li><li>뉴디어 지원서에 낼 생성형 AI 활용 사례 1개를 A4 반 장으로 쓴다. 무엇을 AI에 맡겼고 결과를 어떻게 검증했는지까지 적는다.</li><li>엔라이튼 지원 여부를 정하기 전에 세금계산서 발행과 B2B 정산 흐름을 30분 정도 찾아보고, 협력사 자료 정리 경험과 연결할 문장이 나오는지 확인한다.</li>
+    </ol>
+  </section>
+
+  <div class="verdict">
+    <h2>오늘의 한 줄 결론</h2>
+    <p>오늘 한 곳만 지원한다면 잔디 Business Operations Manager입니다. 적합도가 가장 높고 마감이 2026.12.15로 6일밖에 남지 않았습니다. 1순위로 둔 새 공고 뉴디어는 마감이 2026-12-31이라 AI 활용 사례를 준비해 다음 주에 지원해도 늦지 않습니다.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">SOURCE</span><h2>출처</h2></div>
+    <ul class="sources">
+      <li><a href="https://freehire.me/jobs/keulrieodieo-saeobunyeong-maenijeo-ceo-staff-ju-nyudieo-newdea-yfu7wtlt">뉴디어(Newdea) [클리어디어] 사업운영 매니저/CEO Staff</a></li><li><a href="https://www.wanted.co.kr/wd/396548">토스랩(JANDI) [잔디] Business Operations Manager</a></li><li><a href="https://www.wanted.co.kr/wd/398697">핑크패커 Business Operations Manager</a></li><li><a href="https://www.wanted.co.kr/wd/393206">엔라이튼 운영 담당자 (주니어)</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="badge">OPS</span><h2>운영 지표</h2></div>
+    <p class="note">2026.11.20부터 매일 운영 중 · 누적 20일</p>
+    <p class="note">오늘 검색 20회 · 원문 확인 32건 · 검토 후 제외 7건 · 추천 4건</p>
+    
+    <p class="note">제외한 공고: 러닝포인트 서비스 운영 매니저, 리디 글로벌 자유연재 플랫폼 운영 매니저, 비누랩스 Operations Manager, 더스윙 셔틀 버스 현장 운영 매니저, 누리하우스 어카운트 매니저 리드, 마이크로소프트 Business Operations and Planning Manager(원문 &#39;마감된 공고&#39; 또는 &#39;지원 마감&#39; 표시) / 에스유엠 사업 운영 관리(근무지 경기 시흥), 효원HM 사업관리(PM)(근무지 부산), 컨플 CX 운영매니저(근무지 강원 춘천, 마감일 2026-12-06 경과), 더스윙 BIKE 렌탈 영업지원(근무지 대구) / 휴머스온 전략기획 담당자(경력 5년 이상), 이수시스템 전략기획 담당자(경력 6년 이상), 지엔에이컴퍼니 CN Business Manager(경력 3년 이상, 비즈니스 중국어 필수), 팜커넥팅 헬스케어 전략기획(경력 3년 이상, 예산·Forecast 실무 필수) / 블리몽키즈 풀필먼트 운영 담당자, 지엔에이컴퍼니 Account Manager(국내·중화권)(원문에 &#39;상시채용&#39; 표기뿐이라 지원 가능 근거 불충분) / 에스엠이솔루션 운영매니저, 비전스페이스 사업운영 및 경영지원 담당자, 아이비즈소프트웨어 사업기획·제안 담당자, 아우라메디 서비스 운영 매니저(오늘 열린 원문이 며칠 전 저장본뿐이라 현재 모집 여부 확인 불가) / 대영모빌리티 운영사업관리팀, 글로벌에이디 플랫폼 기획 &amp; 사업운영 매니저, 핑크패커 TIPS·R&amp;D Operations(freehire), 화해글로벌 사업운영, 토스 Operations Manager 외 원티드 4건(오늘 원문 열기 실패) / 씨디네트웍스 클라우드 서비스 매니저(CDN 기술지원 직무로 희망 직무 불일치), 아이코닉무브먼트 사업기획 담당자(경력 3년 이상, 고용형태 정규직 외), 채널5코리아 플랫폼 운영 매니저(원문에 업무 내용·자격요건 없음)</p>
+    
+    
+    <p class="note">지난 리포트:
+      <a href="../archive/2026-12-09.html">12-09</a> · <a href="../archive/2026-12-08.html">12-08</a> · <a href="../archive/2026-12-07.html">12-07</a> · <a href="../archive/2026-12-06.html">12-06</a> · <a href="../archive/2026-12-05.html">12-05</a> · <a href="../archive/2026-12-04.html">12-04</a> · <a href="../archive/2026-12-03.html">12-03</a> · <a href="../archive/2026-12-02.html">12-02</a> · <a href="../archive/2026-12-01.html">12-01</a> · <a href="../archive/2026-11-30.html">11-30</a> · <a href="../archive/2026-11-29.html">11-29</a> · <a href="../archive/2026-11-28.html">11-28</a> · <a href="../archive/2026-11-27.html">11-27</a> · <a href="../archive/2026-11-26.html">11-26</a>
+    </p>
+    
+  </section>
+
+  <footer>Claude 예약 작업이 공고를 분석하고, GitHub Actions가 매일 자동으로 만든 페이지예요. 생성 2026-12-09 09:02 KST</footer>
+</div>
+</body>
+</html>
