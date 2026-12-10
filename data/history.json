@@ -1,5 +1,57 @@
 [
   {
+    "date": "2026-12-10",
+    "ops": {
+      "searches": 21,
+      "fetched": 24,
+      "excluded": [
+        "뉴디어 상품기획 BM, 더스윙 셔틀 버스 현장 운영 매니저, 더스윙 BIKE 렌탈 영업지원(대구), 백패커 텐바이텐 PB 상품 운영 매니저(원문 '마감된 공고' 표시)",
+        "에이치티엠 기업 운영 관리직(근무지 부산, 접수기간 2026-12-09 종료)",
+        "트릿지 Business Operations Manager(경력 5년 이상), 토스씨엑스 HR Operations Manager(HRM 경력 5~10년), 피유엠피 서비스(물류 및 정비) 운영 매니저(물류 현장 경력 3년 이상, '상시채용' 표기뿐), 패스트파이브 사업기획·운영 매니저(제휴·입점 영업 경력 3년 이상)",
+        "플레이스앤 네이버페이 커넥트 운영 매니저(계약직 12개월), 타이탄컴퍼니 운영매니저(3개월 인턴 계약 후 전환 검토)",
+        "솔루투스 인슈어테크 데이터 운영 매니저, 브레인데크 경영기획 매니저, 미켈로로보틱스 Business Operations Manager, 핑크패커 Business Operations Manager(freehire), 하이앤드 사업운영 매니저, 토스플레이스 사업 운영 매니저, 토스 DataOps Manager(오늘 열린 원문이 며칠~몇 주 전 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "뉴디어 사업운영 매니저/CEO Staff, 대영모빌리티 운영사업관리팀, 글로벌에이디 플랫폼 기획 & 사업운영 매니저, 화해글로벌 사업운영, 토스 Product Operations Manager, 원티드 2건, 리멤버·캐치·kyndof 각 1건(오늘 원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "토스씨엑스",
+        "title": "Operations Manager (제품운영/인력운영)",
+        "total": 68,
+        "deadline_text": "확인 필요",
+        "url": "https://toss.im/career/job-detail?job_id=7868851003"
+      },
+      {
+        "company": "토스랩(JANDI)",
+        "title": "[잔디] Business Operations Manager",
+        "total": 70,
+        "deadline_text": "2026.12.15",
+        "url": "https://www.wanted.co.kr/wd/396548"
+      },
+      {
+        "company": "토스뱅크",
+        "title": "Product Operations Manager (Ads)",
+        "total": 68,
+        "deadline_text": "확인 필요",
+        "url": "https://toss.im/career/job-detail?job_id=7972062003"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "엔라이튼",
+        "title": "운영 담당자 (주니어)",
+        "total": 54,
+        "deadline_text": "2026.12.15",
+        "url": "https://www.wanted.co.kr/wd/393206"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "ops": {
       "searches": 20,
