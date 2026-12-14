@@ -1,5 +1,63 @@
 [
   {
+    "date": "2026-12-14",
+    "ops": {
+      "searches": 23,
+      "fetched": 28,
+      "excluded": [
+        "한스컨설팅 디지털포렌식 사업기획 대리급(원문 'closed Dec 8' 표시, 경력 3~7년), 버핏서울 경영기획 매니저(마감일 12.09 경과, 경력 6년 이상), 우주텍 자사몰 MD(마감일 11.06 경과), 무하유 HR 서비스 영업(마감일 11.11 경과), 우주로테크 Project Manager 2024년 공고('마감된 공고' 표시)",
+        "롯데웰푸드 물류기획/운영 매니저(경력 10년 이상), 우주텍 트래블기어 소싱(경력 7년 이상), 패스트파이브 사업기획·운영 매니저(제휴 영업·가맹 관리 3년 이상), 하이앤드 사업운영 매니저(경력 3년 이상, 법인장 직무), 에이치제이웨이브 신규 브랜드 사업운영 매니저(브랜드 MD 경력 3년 이상), 앳홈 THOME Business Builder(비즈니스 영어·해외 출장 필수, 적합도 50점 미만)",
+        "에어빌리티 COO 직속 전략·운영 매니저(근무지 경기 용인), 엠플라인 무신사 스튜디오 운영 매니저(고용형태 '정규직 외')",
+        "대영모빌리티 운영사업관리팀, 에스엠이솔루션 운영매니저, 코멘토 B2B 사업개발 매니저, 채널5코리아 테크 플랫폼 운영 매니저(오늘 열린 원문이 2~15일 전 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "빗썸 서비스 사업기획 담당자, 엔라이튼 운영 담당자, 원티드 2건, 리멤버 1건, 인디스워크 1건(오늘 원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "우주로테크",
+        "title": "[우주기술 벤처기업] 사업기획관리 매니저",
+        "total": 71,
+        "deadline_text": "2026-12-25",
+        "url": "https://freehire.me/jobs/ujugisul-benceogieob-saeobgihoeggwanri-maenijeo-ju-ujurotekeu-q55xfp7u"
+      },
+      {
+        "company": "토스씨엑스",
+        "title": "Operations Manager (제품운영/인력운영)",
+        "total": 68,
+        "deadline_text": "확인 필요 (원문에 마감일 표기 없음)",
+        "url": "https://toss.im/career/job-detail?job_id=7868851003"
+      },
+      {
+        "company": "버즈빌(Buzzvil)",
+        "title": "[Revenue Product] Operation Manager (경력 무관)",
+        "total": 67,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/396721"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "SK네트웍스서비스",
+        "title": "[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용",
+        "total": 56,
+        "deadline_text": "2026.12.27 (일) 23:59",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051"
+      },
+      {
+        "company": "토스(비바리퍼블리카)",
+        "title": "DataOps Manager",
+        "total": 61,
+        "deadline_text": "확인 필요 (원문에 마감일 표기 없음)",
+        "url": "https://toss.im/career/job-detail?job_id=7995370003"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "ops": {
       "searches": 16,
