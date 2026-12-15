@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-15",
+    "ops": {
+      "searches": 35,
+      "fetched": 46,
+      "excluded": [
+        "버즈빌 [Revenue Product] Operation Manager, 팀스파르타 B2B 사업 운영 매니저 다른 게시본(원티드 400199), 오픈서베이 Operations Manager, 문토 서비스 운영·기획 매니저, 이너트립 운영매니저, 채널톡 Strategy Specialist, 이랜서 고객관리 및 운영지원, 비누랩스 Business Development Manager, mofl Business Operations Manager, 우주텍 안산 기술연구소(원문 '마감된 공고' 또는 '마감' 표시)",
+        "하츠 경영기획 담당자(마감일 12.13 경과), 디버 운영팀 관제·CS 매니저(마감일 12.13 경과), 에이치에스오퍼레이션 호텔 밸류업 담당자(마감일 11.12 경과), 키아컴퍼니 사업관리팀(마감일 9.15 경과), SM엔터테인먼트 FC 매니지먼트, 마이크로소프트 Business Operations and Planning Manager(마감 표시, 경력 8년 이상)",
+        "인플루디오 국내 사업운영 매니저(경력 3~6년, 포토카드 시장 소싱 경험 요구, 오늘 마감), 리디 글로벌 자유연재 플랫폼 운영 매니저(경력 3년 이상, 원어민 수준 영어 필수), 스테이폴리오 운영매니저(숙박 운영 경력 3~6년, 야간 당직), 클래스101 세일즈 오퍼레이션 매니저(B2B 세일즈 경력 필요, 적합도 50점 미만), 팀스파르타 Account Executive(영업 직무), 우주텍 트래블기어 소싱(경력 7년 이상), NIT Service HR운영 담당자(인사 직무), 교원구몬 학습관리 코칭 매니저(위탁 계약 형태, 직무 불일치)",
+        "우주에이엠에프 IT 기획(근무지 경기 수원, 경력 3년 이상), 서진엔텍 사업기획·경영관리(근무지 경남 김해), 서울 세계청년대회 조직위원회 운영총괄부·순례자부·국제부 매니저(프로젝트 계약직)",
+        "우주로테크 사업기획관리 매니저(오늘 열린 원문이 12월 14일 저장본뿐), 브레인데크 경영기획 매니저(12월 6일 저장본뿐), 토스 DataOps Manager·토스뱅크 Data Manager(Mart)·토스씨엑스 HR Operations Manager(10월 저장본뿐), 나인투원 운영기획·운영 데이터 분석 매니저(10월 저장본뿐, 경력 3년 이상), 버핏서울 영업기획 매니저(저장본뿐, 경력 5년 이상), 팀스파르타 B2G 사업 운영 매니저(10월 저장본뿐)",
+        "토스씨엑스 Operations Manager(제품운영/인력운영), 원티드 7건, 캐치 2건, 리멤버 2건, 토스 2건, 더팀스 1건, 인디스워크 1건(오늘 원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "SK네트웍스서비스",
+        "title": "[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용",
+        "total": 56,
+        "deadline_text": "2026.12.27 (일) 23:59",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "ops": {
       "searches": 23,

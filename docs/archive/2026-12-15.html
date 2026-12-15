@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>데일리 기업 분석 브리프 · 2026년 12월 15일 (화)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f1ec; --paper:#ffffff; --ink:#1a1d24; --muted:#6b7080; --line:#e6e2d9;
+  --hero:#121826; --hero-ink:#ffffff; --hero-sub:#b9c0cf;
+  --accent:#e8501f; --accent-ink:#ffffff; --sum-bg:#fdf4ea; --sum-line:#f3d9bd; --sum-title:#c2410c;
+  --good:#1f7a4d; --good-bg:#e5f4ec; --mid:#9a6700; --mid-bg:#fbf1d6; --low:#8a8f9c; --low-bg:#eef0f3;
+  --warn:#b42318; --warn-bg:#fde8e6; --link:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+    --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+    --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+    --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+    --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+  --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+  --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+  --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+  --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--link);word-break:break-all}
+.hero{background:var(--hero);color:var(--hero-ink);padding:40px 24px 32px}
+.eyebrow{letter-spacing:.14em;font-size:13px;color:var(--hero-sub);font-weight:500}
+.hero h1{margin:8px 0 10px;font-size:34px;font-weight:900;line-height:1.2}
+.hero .meta{color:var(--hero-sub);font-size:15px}
+.summary{background:var(--sum-bg);border-bottom:2px solid var(--sum-line);padding:24px}
+.summary h2{color:var(--sum-title);font-size:19px;margin:0 0 10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.kpi{background:var(--paper);border:1px solid var(--sum-line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-weight:900}
+.kpi span{font-size:12px;color:var(--muted)}
+section{padding:28px 24px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.badge{background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.sec-head h2{margin:0;font-size:22px;font-weight:900}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.score{display:inline-block;font-weight:900;padding:2px 9px;border-radius:8px;white-space:nowrap}
+.s-high{color:var(--good);background:var(--good-bg)}
+.s-mid{color:var(--mid);background:var(--mid-bg)}
+.s-low{color:var(--low);background:var(--low-bg)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--low-bg);color:var(--muted);margin-left:4px;white-space:nowrap}
+.tag.re{background:var(--mid-bg);color:var(--mid)}
+.tag.urgent{background:var(--warn-bg);color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px;font-size:12px;color:var(--muted)}
+.bars div b{display:block;color:var(--ink);font-size:15px}
+.rank{font-size:40px;font-weight:900;color:var(--accent);line-height:1;margin-right:6px}
+.top h3{display:flex;align-items:baseline}
+.quote{border-left:4px solid var(--accent);background:var(--sum-bg);padding:12px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:15px}
+ol.actions{padding-left:20px;margin:0}
+ol.actions li{margin:10px 0}
+.verdict{background:var(--hero);color:var(--hero-ink);padding:28px 24px}
+.verdict h2{margin:0 0 8px;font-size:15px;color:var(--hero-sub);letter-spacing:.08em;font-weight:500}
+.verdict p{margin:0;font-size:19px;font-weight:700;line-height:1.6}
+.note{font-size:13px;color:var(--muted)}
+.sources{font-size:13px}
+.sources li{margin:4px 0}
+footer{padding:20px 24px 40px;font-size:12px;color:var(--muted)}
+@media (max-width:480px){
+  .hero{padding:32px 16px 26px}.hero h1{font-size:28px}
+  section,.summary,.verdict,footer{padding-left:16px;padding-right:16px}
+  .kpi b{font-size:18px}
+  .card dl{grid-template-columns:1fr}.card dt{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">DAILY COMPANY BRIEF</div>
+    <h1>데일리 기업 분석 브리프</h1>
+    <div class="meta">2026년 12월 15일 (화) · 검색 기준 최근 7일 공고 · 운영 25일째</div>
+  </header>
+
+  <div class="summary">
+    <h2>오늘의 채용 브리핑</h2>
+    <ul>
+      <li>오늘 원문을 직접 열어 모집 중임을 확인한 공고는 3개뿐입니다. 저장본만 열리거나 원문이 열리지 않은 공고가 많아 억지로 채우지 않았습니다.</li><li>가장 먼저 볼 공고는 팀스파르타 B2B 사업 운영 매니저(AX 교육사업)입니다. 경력 1~5년 조건이고, 운영 기준을 문서로 세우고 예외 상황을 끝까지 처리하는 일이라 매뉴얼 제작과 이슈 대응 시간 단축 경험이 그대로 연결됩니다.</li><li>핑크패커 Business Operations Manager는 12월 31일, SK네트웍스서비스 Solution CIC 사업기획은 12월 27일 마감으로 둘 다 오늘도 모집 중입니다.</li><li>어제까지 추천했던 버즈빌 Revenue Product Operation Manager는 오늘 원문에 &#39;마감된 공고&#39;가 떠서 뺐습니다. 우주로테크 사업기획관리 매니저는 오늘 연 원문이 12월 14일 저장본뿐이라 이번에는 넣지 않았습니다.</li>
+      
+    </ul>
+    <div class="kpis">
+      <div class="kpi"><b>1</b><span>새로 찾은 적합 공고</span></div>
+      <div class="kpi"><b>68</b><span>최고 적합도</span></div>
+      <div class="kpi"><b>12/27</b><span>가장 가까운 마감</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">TABLE</span><h2>채용공고 비교표</h2></div>
+    
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>기업명</th><th>직무</th><th>경력 요건</th><th>적합도</th><th>마감일</th><th>우선순위</th><th>링크</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td>팀스파르타</td>
+            <td>B2B 사업 운영 매니저 (AX 교육사업)</td>
+            <td>경력 1~5년</td>
+            <td><span class="score s-mid">68</span></td>
+            <td>상시채용</td>
+            <td>1</td>
+            <td><a href="https://www.wanted.co.kr/wd/400353">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>핑크패커 <span class="tag re">재추천</span></td>
+            <td>Business Operations Manager</td>
+            <td>경력 2~5년</td>
+            <td><span class="score s-mid">65</span></td>
+            <td>2026.12.31</td>
+            <td>2</td>
+            <td><a href="https://www.wanted.co.kr/wd/398697">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>SK네트웍스서비스 <span class="tag re">재추천</span></td>
+            <td>[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용</td>
+            <td>신입 또는 경력 1~5년</td>
+            <td><span class="score s-mid">56</span></td>
+            <td>2026.12.27 (일) 23:59</td>
+            <td>3</td>
+            <td><a href="https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051">원문</a></td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    <p class="note">적합도 = 직무 경험 40 + 필수 자격 30 + 산업·도메인 20 + 근무 조건 10. 70점 이상 초록, 55~69 노랑, 그 아래 회색.</p>
+  </section>
+
+  
+  <section>
+    <div class="sec-head"><span class="badge">TREND</span><h2>공통 요구 역량</h2></div>
+    <p>운영 직무 공고 대부분이 숫자·계약·일정 자료를 정확히 다루는 능력과, 반복 업무를 기준 문서나 자동화(스프레드시트, Apps Script, AI 도구)로 바꿔 본 경험을 요구합니다.</p>
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">DETAIL</span><h2>공고별 상세 분석</h2></div>
+    
+    <div class="card">
+      <h3>팀스파르타 · B2B 사업 운영 매니저 (AX 교육사업)</h3>
+      <div class="sub">서울 강남구 테헤란로 311 아남타워 · 확인 필요 (원문에 고용형태 표기 없음) · 등록 확인 필요 / 마감 상시채용</div>
+      <div class="bars">
+        <div><b>26/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>12/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 · IT·플랫폼·교육 등 운영 업무 경력 1년 이상, 숫자·계약·비용 정보를 정확히 다루는 능력, 예외 상황을 끝까지 해결하는 태도</dd>
+        <dt>맞는 역량</dt><dd>선조치 이슈와 보고 이슈를 나누는 매뉴얼 틀을 만들어 대응 시간을 20분에서 10분으로 줄인 운영 기준 수립 경험 / 협력사 자료 요청을 3일 안에 정리해 전달하고 운영툴 개선안을 취합한 외부 파트너 조율 경험 / 11개월 운영 기록을 월 단위로 엑셀 관리한 데이터 정리 경험</dd>
+        <dt>우선순위</dt><dd>1순위 · 최근 7일 추천 기록에 없는 새 공고이고, 경력 1년 이상 조건이라 지원 자격 부담이 적으면서 운영 기준 수립 업무가 매뉴얼 제작 경험과 가장 직접 맞닿습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문 마감일 &#39;상시채용&#39;, &#39;마감된 공고&#39; 문구 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/400353">https://www.wanted.co.kr/wd/400353</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>핑크패커 · Business Operations Manager</h3>
+      <div class="sub">서울 종로구 동숭길 122-6 · 확인 필요 (원문에 고용형태 표기 없음) · 등록 확인 필요 / 마감 2026.12.31</div>
+      <div class="bars">
+        <div><b>24/40</b>직무 경험</div>
+        <div><b>20/30</b>필수 자격</div>
+        <div><b>13/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~5년 · TIPS·정부 R&amp;D 과제 일정·집행·증빙·정산 관리, 여러 마감 동시 관리, 문서·데이터 정확성, 외부 파트너 커뮤니케이션</dd>
+        <dt>맞는 역량</dt><dd>사업 종료 5개월 전부터 운영 기록을 정리해 공유한 일정·자료 관리 경험 / 협력사 자료 요청을 3일 안에 정리해 전달한 외부 커뮤니케이션 경험 / Daily Report로 매 교신 내용과 이슈를 기록한 증빙·보고 습관</dd>
+        <dt>우선순위</dt><dd>2순위 · 과제 일정·보고·정산 관리가 사업 운영 자료 정리 경험과 가깝고 마감까지 16일 남았지만, 최근 7일 안에 추천했던 공고라 새 공고 다음에 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 원티드 원문에 &#39;마감일 2026.12.31&#39; 표기, &#39;마감된 공고&#39; 문구 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/398697">https://www.wanted.co.kr/wd/398697</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>SK네트웍스서비스 · [SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용</h3>
+      <div class="sub">서울 종로구 종로 392 리마크빌 종로 2층 · 정규직 (수습 3개월) · 등록 2026.12.02 (접수 시작일) / 마감 2026.12.27 (일) 23:59</div>
+      <div class="bars">
+        <div><b>14/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>10/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>신입 또는 경력 1~5년 · 관리회계 기반 조직별 손익 관리, 경영계획·KPI 수립, 회의체 운영, 대졸 이상</dd>
+        <dt>맞는 역량</dt><dd>월 단위 운영 기록을 엑셀로 관리한 숫자 정리 경험 / 반복 이슈를 문서로 정리하고 해결 방안까지 붙인 보고 경험</dd>
+        <dt>우선순위</dt><dd>3순위 · 신입 지원이 가능한 대기업 계열 정규직 사업기획 자리라 조건은 가장 좋지만, 관리회계·손익관리 실무 경험이 없어 직무 일치도가 낮습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 인크루트 원문에 &#39;D-12&#39; 표시와 접수기간 &#39;2026.12.02 ~ 2026.12.27 23:59&#39;, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051">https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051</a></dd>
+      </dl>
+    </div>
+    
+  </section>
+
+  
+  <section class="top">
+    <div class="sec-head"><span class="badge">TOP 3</span><h2>오늘의 추천 TOP 3</h2></div>
+    
+    <div class="card">
+      <h3><span class="rank">1</span>팀스파르타 · B2B 사업 운영 매니저 (AX 교육사업)</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>오늘 확인한 공고 중 유일한 새 공고이고, 운영 기준을 만들고 예외를 끝까지 처리하는 업무가 위성 관제 현장에서 매뉴얼로 팀 대응 방식을 바꾼 경험과 가장 직접 연결됩니다.</dd>
+        <dt>이력서 강조점</dt><dd>선조치 이슈와 보고 이슈를 나눈 매뉴얼 틀을 만들어 대응 시간을 20분에서 10분으로 줄인 경험</dd>
+        <dt>포트폴리오</dt><dd>반복 이슈 정리 문서와 대응 매뉴얼 틀(민감 정보 제거본)</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">2</span>핑크패커 · Business Operations Manager</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>정부 R&amp;D 과제의 일정·증빙·보고를 챙기는 일이 사업 기간 동안 운영 기록을 관리하고 종료 전에 정리해 넘긴 경험과 구조가 같습니다.</dd>
+        <dt>이력서 강조점</dt><dd>약 11개월 운영 기록을 월 단위로 관리하고 사업 종료 5개월 전부터 엑셀로 정리해 공유한 경험</dd>
+        <dt>포트폴리오</dt><dd>월별 운영 기록 관리 엑셀 정리본</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">3</span>SK네트웍스서비스 · [SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>신입부터 지원할 수 있는 정규직 사업기획 자리라 운영에서 기획으로 옮겨 가는 첫 단계로 의미가 있고, 마감이 12월 27일로 정해져 있습니다.</dd>
+        <dt>이력서 강조점</dt><dd>반복 이슈를 문서로 정리하고 원인과 해결 방안을 함께 보고한 경험</dd>
+        <dt>포트폴리오</dt><dd>지식그래프 기반 챗봇 연구(KCI 1저자)에서 문제를 구조화한 과정</dd>
+      </dl>
+    </div>
+    
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">TODO</span><h2>오늘 해야 할 액션 3가지</h2></div>
+    <ol class="actions">
+      <li>팀스파르타 원티드 공고에서 &#39;지원하기&#39;를 눌러 지원 창이 열리는지 먼저 확인하고, 고용형태(정규직 여부)를 채용 담당자 안내나 지원 화면에서 확인한다.</li><li>팀스파르타 지원서 첫 문단에 매뉴얼 틀 제작으로 대응 시간을 20분에서 10분으로 줄인 사례를 숫자와 함께 쓴다.</li><li>SK네트웍스서비스 지원 여부는 12월 20일 전에 정한다. 공헌이익, 조직별 손익 같은 관리회계 기본 개념을 한 장으로 정리해 보고 면접에서 설명할 수 있는지 판단한다.</li>
+    </ol>
+  </section>
+
+  <div class="verdict">
+    <h2>오늘의 한 줄 결론</h2>
+    <p>오늘 한 곳만 지원한다면 팀스파르타 B2B 사업 운영 매니저입니다. 경력 1년 이상 조건이라 자격 부담이 적고, 운영 기준을 세우고 예외를 처리하는 일이 지원자가 위성 관제 현장에서 실제로 해 온 일과 가장 가깝습니다. 같은 제목의 다른 게시본(원티드 400199)은 마감됐으니 반드시 400353 공고로 지원하세요.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">SOURCE</span><h2>출처</h2></div>
+    <ul class="sources">
+      <li><a href="https://www.wanted.co.kr/wd/400353">팀스파르타 B2B 사업 운영 매니저 (AX 교육사업)</a></li><li><a href="https://www.wanted.co.kr/wd/398697">핑크패커 Business Operations Manager</a></li><li><a href="https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051">SK네트웍스서비스 [SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="badge">OPS</span><h2>운영 지표</h2></div>
+    <p class="note">2026.11.20부터 매일 운영 중 · 누적 25일</p>
+    <p class="note">오늘 검색 35회 · 원문 확인 46건 · 검토 후 제외 6건 · 추천 3건</p>
+    
+    <p class="note">제외한 공고: 버즈빌 [Revenue Product] Operation Manager, 팀스파르타 B2B 사업 운영 매니저 다른 게시본(원티드 400199), 오픈서베이 Operations Manager, 문토 서비스 운영·기획 매니저, 이너트립 운영매니저, 채널톡 Strategy Specialist, 이랜서 고객관리 및 운영지원, 비누랩스 Business Development Manager, mofl Business Operations Manager, 우주텍 안산 기술연구소(원문 &#39;마감된 공고&#39; 또는 &#39;마감&#39; 표시) / 하츠 경영기획 담당자(마감일 12.13 경과), 디버 운영팀 관제·CS 매니저(마감일 12.13 경과), 에이치에스오퍼레이션 호텔 밸류업 담당자(마감일 11.12 경과), 키아컴퍼니 사업관리팀(마감일 9.15 경과), SM엔터테인먼트 FC 매니지먼트, 마이크로소프트 Business Operations and Planning Manager(마감 표시, 경력 8년 이상) / 인플루디오 국내 사업운영 매니저(경력 3~6년, 포토카드 시장 소싱 경험 요구, 오늘 마감), 리디 글로벌 자유연재 플랫폼 운영 매니저(경력 3년 이상, 원어민 수준 영어 필수), 스테이폴리오 운영매니저(숙박 운영 경력 3~6년, 야간 당직), 클래스101 세일즈 오퍼레이션 매니저(B2B 세일즈 경력 필요, 적합도 50점 미만), 팀스파르타 Account Executive(영업 직무), 우주텍 트래블기어 소싱(경력 7년 이상), NIT Service HR운영 담당자(인사 직무), 교원구몬 학습관리 코칭 매니저(위탁 계약 형태, 직무 불일치) / 우주에이엠에프 IT 기획(근무지 경기 수원, 경력 3년 이상), 서진엔텍 사업기획·경영관리(근무지 경남 김해), 서울 세계청년대회 조직위원회 운영총괄부·순례자부·국제부 매니저(프로젝트 계약직) / 우주로테크 사업기획관리 매니저(오늘 열린 원문이 12월 14일 저장본뿐), 브레인데크 경영기획 매니저(12월 6일 저장본뿐), 토스 DataOps Manager·토스뱅크 Data Manager(Mart)·토스씨엑스 HR Operations Manager(10월 저장본뿐), 나인투원 운영기획·운영 데이터 분석 매니저(10월 저장본뿐, 경력 3년 이상), 버핏서울 영업기획 매니저(저장본뿐, 경력 5년 이상), 팀스파르타 B2G 사업 운영 매니저(10월 저장본뿐) / 토스씨엑스 Operations Manager(제품운영/인력운영), 원티드 7건, 캐치 2건, 리멤버 2건, 토스 2건, 더팀스 1건, 인디스워크 1건(오늘 원문 열기 실패)</p>
+    
+    
+    <p class="note">지난 리포트:
+      <a href="../archive/2026-12-15.html">12-15</a> · <a href="../archive/2026-12-14.html">12-14</a> · <a href="../archive/2026-12-13.html">12-13</a> · <a href="../archive/2026-12-11.html">12-11</a> · <a href="../archive/2026-12-10.html">12-10</a> · <a href="../archive/2026-12-09.html">12-09</a> · <a href="../archive/2026-12-08.html">12-08</a> · <a href="../archive/2026-12-07.html">12-07</a> · <a href="../archive/2026-12-06.html">12-06</a> · <a href="../archive/2026-12-05.html">12-05</a> · <a href="../archive/2026-12-04.html">12-04</a> · <a href="../archive/2026-12-03.html">12-03</a> · <a href="../archive/2026-12-02.html">12-02</a> · <a href="../archive/2026-12-01.html">12-01</a>
+    </p>
+    
+  </section>
+
+  <footer>Claude 예약 작업이 공고를 분석하고, GitHub Actions가 매일 자동으로 만든 페이지예요. 생성 2026-12-15 09:04 KST</footer>
+</div>
+</body>
+</html>
