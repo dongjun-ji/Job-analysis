@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>데일리 기업 분석 브리프 · 2026년 12월 17일 (목)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f1ec; --paper:#ffffff; --ink:#1a1d24; --muted:#6b7080; --line:#e6e2d9;
+  --hero:#121826; --hero-ink:#ffffff; --hero-sub:#b9c0cf;
+  --accent:#e8501f; --accent-ink:#ffffff; --sum-bg:#fdf4ea; --sum-line:#f3d9bd; --sum-title:#c2410c;
+  --good:#1f7a4d; --good-bg:#e5f4ec; --mid:#9a6700; --mid-bg:#fbf1d6; --low:#8a8f9c; --low-bg:#eef0f3;
+  --warn:#b42318; --warn-bg:#fde8e6; --link:#1d4ed8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+    --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+    --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+    --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+    --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1015; --paper:#171a21; --ink:#e9eaee; --muted:#9aa0ad; --line:#2a2e38;
+  --hero:#05070c; --hero-ink:#ffffff; --hero-sub:#9aa3b5;
+  --accent:#ff6a3d; --sum-bg:#231a12; --sum-line:#4a3420; --sum-title:#ff9a6b;
+  --good:#5fd39a; --good-bg:#16291f; --mid:#f0c35a; --mid-bg:#2c2412; --low:#a3a8b3; --low-bg:#22262e;
+  --warn:#ff8a7a; --warn-bg:#3a1a17; --link:#8ab4ff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR",-apple-system,BlinkMacSystemFont,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:720px;margin:0 auto;background:var(--paper);min-height:100vh}
+a{color:var(--link);word-break:break-all}
+.hero{background:var(--hero);color:var(--hero-ink);padding:40px 24px 32px}
+.eyebrow{letter-spacing:.14em;font-size:13px;color:var(--hero-sub);font-weight:500}
+.hero h1{margin:8px 0 10px;font-size:34px;font-weight:900;line-height:1.2}
+.hero .meta{color:var(--hero-sub);font-size:15px}
+.summary{background:var(--sum-bg);border-bottom:2px solid var(--sum-line);padding:24px}
+.summary h2{color:var(--sum-title);font-size:19px;margin:0 0 10px}
+.summary ul{margin:0;padding-left:20px}
+.summary li{margin:6px 0;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.kpi{background:var(--paper);border:1px solid var(--sum-line);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px;font-weight:900}
+.kpi span{font-size:12px;color:var(--muted)}
+section{padding:28px 24px;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.badge{background:var(--accent);color:var(--accent-ink);font-weight:700;font-size:12px;letter-spacing:.06em;padding:5px 12px;border-radius:999px}
+.sec-head h2{margin:0;font-size:22px;font-weight:900}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--bg);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.score{display:inline-block;font-weight:900;padding:2px 9px;border-radius:8px;white-space:nowrap}
+.s-high{color:var(--good);background:var(--good-bg)}
+.s-mid{color:var(--mid);background:var(--mid-bg)}
+.s-low{color:var(--low);background:var(--low-bg)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:6px;background:var(--low-bg);color:var(--muted);margin-left:4px;white-space:nowrap}
+.tag.re{background:var(--mid-bg);color:var(--mid)}
+.tag.urgent{background:var(--warn-bg);color:var(--warn)}
+.card{border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+.card h3{margin:0 0 4px;font-size:18px}
+.card .sub{color:var(--muted);font-size:14px;margin-bottom:10px}
+.card dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 12px;font-size:14px}
+.card dt{color:var(--muted)}
+.card dd{margin:0}
+.bars{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0 4px;font-size:12px;color:var(--muted)}
+.bars div b{display:block;color:var(--ink);font-size:15px}
+.rank{font-size:40px;font-weight:900;color:var(--accent);line-height:1;margin-right:6px}
+.top h3{display:flex;align-items:baseline}
+.quote{border-left:4px solid var(--accent);background:var(--sum-bg);padding:12px 14px;border-radius:0 10px 10px 0;margin:10px 0;font-size:15px}
+ol.actions{padding-left:20px;margin:0}
+ol.actions li{margin:10px 0}
+.verdict{background:var(--hero);color:var(--hero-ink);padding:28px 24px}
+.verdict h2{margin:0 0 8px;font-size:15px;color:var(--hero-sub);letter-spacing:.08em;font-weight:500}
+.verdict p{margin:0;font-size:19px;font-weight:700;line-height:1.6}
+.note{font-size:13px;color:var(--muted)}
+.sources{font-size:13px}
+.sources li{margin:4px 0}
+footer{padding:20px 24px 40px;font-size:12px;color:var(--muted)}
+@media (max-width:480px){
+  .hero{padding:32px 16px 26px}.hero h1{font-size:28px}
+  section,.summary,.verdict,footer{padding-left:16px;padding-right:16px}
+  .kpi b{font-size:18px}
+  .card dl{grid-template-columns:1fr}.card dt{margin-top:6px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">DAILY COMPANY BRIEF</div>
+    <h1>데일리 기업 분석 브리프</h1>
+    <div class="meta">2026년 12월 17일 (목) · 검색 기준 최근 7일 공고 · 운영 27일째</div>
+  </header>
+
+  <div class="summary">
+    <h2>오늘의 채용 브리핑</h2>
+    <ul>
+      <li>오늘은 원문으로 모집 중을 확인한 공고 6건을 추천합니다. 새 공고는 딜로이트 안진회계법인 1건이고, 나머지 5건은 최근 추천 기록에 있던 공고를 오늘 원문으로 다시 확인한 것입니다.</li><li>새로 찾은 딜로이트 안진회계법인 전략기획·경영관리 신입 컨설턴트는 신입/경력 3년 이하를 받고 12월 29일에 마감합니다. 다만 관리회계·성과관리 컨설팅이 중심이라 운영 경험과의 직접 일치도는 낮은 편입니다.</li><li>적합도만 보면 여전히 한국모바일결제 서비스 운영 매니저가 가장 높습니다. 반복 이슈 원인 분석과 응대 매뉴얼 정비가 위성 관제에서 대응 시간을 20분에서 10분으로 줄인 경험과 그대로 맞습니다.</li><li>SK네트웍스서비스 Solution CIC 사업기획(12월 27일 마감, D-10)과 CJ올리브영 Corporate Strategy Manager도 오늘 원문에서 모집 중이었지만 6건 제한으로 표에서는 뺐습니다.</li><li>원티드·리멤버·캐치 새 공고 상당수가 오늘 원문 열기에 실패하거나 &#39;마감된 공고&#39;로 바뀌어 새 공고가 1건에 그쳤습니다.</li>
+      
+    </ul>
+    <div class="kpis">
+      <div class="kpi"><b>1</b><span>새로 찾은 적합 공고</span></div>
+      <div class="kpi"><b>74</b><span>최고 적합도</span></div>
+      <div class="kpi"><b>12/29</b><span>가장 가까운 마감</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">TABLE</span><h2>채용공고 비교표</h2></div>
+    
+    <div class="tbl-wrap">
+      <table>
+        <thead><tr><th>기업명</th><th>직무</th><th>경력 요건</th><th>적합도</th><th>마감일</th><th>우선순위</th><th>링크</th></tr></thead>
+        <tbody>
+        
+          <tr>
+            <td>딜로이트 안진회계법인</td>
+            <td>회계감사부문 기업 전략기획 및 경영관리(성과관리, 원가/수익성분석(관리회계)) 신입 컨설턴트</td>
+            <td>신입/경력 3년 이하</td>
+            <td><span class="score s-mid">56</span></td>
+            <td>2026.12.29</td>
+            <td>1</td>
+            <td><a href="https://linkareer.com/activity/363070">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>한국모바일결제 <span class="tag re">재추천</span></td>
+            <td>서비스 운영 매니저</td>
+            <td>경력 2~8년 (자격요건 2년 이상)</td>
+            <td><span class="score s-high">74</span></td>
+            <td>상시채용</td>
+            <td>2</td>
+            <td><a href="https://www.wanted.co.kr/wd/400419">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>팀스파르타 <span class="tag re">재추천</span></td>
+            <td>B2B 사업 운영 매니저 (AX 교육사업)</td>
+            <td>경력 1~5년 (자격요건 운영 경력 1년 이상)</td>
+            <td><span class="score s-mid">68</span></td>
+            <td>상시채용</td>
+            <td>3</td>
+            <td><a href="https://www.wanted.co.kr/wd/400353">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>핑크패커 <span class="tag re">재추천</span></td>
+            <td>Business Operations Manager</td>
+            <td>경력 2~5년</td>
+            <td><span class="score s-mid">65</span></td>
+            <td>2026.12.31</td>
+            <td>4</td>
+            <td><a href="https://www.wanted.co.kr/wd/398697">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>토스(비바리퍼블리카) <span class="tag re">재추천</span></td>
+            <td>DataOps Manager</td>
+            <td>연차 명시 없음</td>
+            <td><span class="score s-mid">61</span></td>
+            <td>확인 필요 (원문에 마감일 표기 없음)</td>
+            <td>5</td>
+            <td><a href="https://toss.im/career/job-detail?job_id=7995370003">원문</a></td>
+          </tr>
+        
+          <tr>
+            <td>브레디스헬스케어 <span class="tag re">재추천</span></td>
+            <td>[CEO Staff] 사업운영/전략 매니저</td>
+            <td>경력 3년 이상</td>
+            <td><span class="score s-mid">57</span></td>
+            <td>확인 필요 (원문에 마감일 표기 없음)</td>
+            <td>6</td>
+            <td><a href="https://bredis.career.greetinghr.com/o/93169">원문</a></td>
+          </tr>
+        
+        </tbody>
+      </table>
+    </div>
+    
+    <p class="note">적합도 = 직무 경험 40 + 필수 자격 30 + 산업·도메인 20 + 근무 조건 10. 70점 이상 초록, 55~69 노랑, 그 아래 회색.</p>
+  </section>
+
+  
+  <section>
+    <div class="sec-head"><span class="badge">TREND</span><h2>공통 요구 역량</h2></div>
+    <p>오늘 본 운영·기획 공고는 숫자와 계약·비용 데이터를 정확히 다루는 능력, 반복 이슈를 운영 기준과 프로세스로 바꾸는 능력을 공통으로 요구합니다. 전략기획 쪽은 손익·예산 같은 경영지표를 읽고 해석하는 역량을 거의 빠짐없이 적고 있습니다.</p>
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">DETAIL</span><h2>공고별 상세 분석</h2></div>
+    
+    <div class="card">
+      <h3>딜로이트 안진회계법인 · 회계감사부문 기업 전략기획 및 경영관리(성과관리, 원가/수익성분석(관리회계)) 신입 컨설턴트</h3>
+      <div class="sub">서울 영등포구 국제금융로 10 (One IFC) · 확인 필요 (원문 채용형태 &#39;신입&#39;으로만 표기) · 등록 2026.11.09 (접수 시작일) / 마감 2026.12.29</div>
+      <div class="bars">
+        <div><b>14/40</b>직무 경험</div>
+        <div><b>24/30</b>필수 자격</div>
+        <div><b>9/20</b>도메인</div>
+        <div><b>9/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>신입/경력 3년 이하 · 학사 이상. 고객사의 성장·포트폴리오·신사업 전략 수립, 경영계획과 사업 타당성 분석, 성과관리·예산관리 체계 수립과 개선, 수익성·원가 산출과 분석(관리회계), 경영관리 정보시스템 구축 컨설팅. 우대: 전략기획·경영관리 경험, 금융회사 현업 경험, 석·박사, SAP FI/CO 등 ERP 경험, 국내외 공인회계사</dd>
+        <dt>맞는 역량</dt><dd>석사 수료(인공지능응용학과) 학력이 우대사항 &#39;석·박사&#39;와 맞음 / 약 11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 데이터 정리 경험 / Python·SQL·Excel로 데이터를 다룬 기술 기반이 수익성·원가 분석 업무의 기초와 연결됨</dd>
+        <dt>우선순위</dt><dd>1순위 · 최근 7일 추천 기록에 없는 새 공고 중 오늘 원문으로 모집 중을 확인한 유일한 공고이고, 신입/경력 3년 이하 요건에 들어가며 12월 29일 마감이 정해져 있습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 링커리어 원문에 &#39;D-12&#39;와 접수기간 &#39;2026.11.09 ~ 2026.12.29&#39;, &#39;홈페이지 지원&#39; 표시, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://linkareer.com/activity/363070">https://linkareer.com/activity/363070</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>한국모바일결제 · 서비스 운영 매니저</h3>
+      <div class="sub">서울 강남구 선릉로 428 (위워크 3호점) · 확인 필요 · 등록 확인 필요 / 마감 상시채용</div>
+      <div class="bars">
+        <div><b>31/40</b>직무 경험</div>
+        <div><b>23/30</b>필수 자격</div>
+        <div><b>12/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~8년 (자격요건 2년 이상) · 서비스 운영·고객 지원·운영 기획 경력 2년 이상, 데이터 기반으로 문제를 정리하고 개선안을 내는 능력, 유관 부서 협업. 주요 업무는 셀프빨래방 결제 서비스 &#39;바로&#39;의 점주·고객 문의 유형 분석, 반복 이슈 원인 파악, 운영 정책·응대 프로세스 정비, 안내 문구 개선안 작성, 업무 자동화·운영 도구 제작</dd>
+        <dt>맞는 역량</dt><dd>반복 이슈를 문서로 정리하고 원인·해결 방안까지 정리한 경험이 &#39;문의 유형 분석과 반복 이슈 원인 파악&#39; 업무와 맞음 / 대응 매뉴얼 틀을 만들어 대응 시간을 약 50% 줄인 경험이 &#39;운영 정책·응대 프로세스 정비&#39;와 맞음 / Python·SQL·Excel 활용 경험이 &#39;업무 자동화·운영 도구 제작&#39;과 연결됨</dd>
+        <dt>우선순위</dt><dd>2순위 · 재추천 공고 중 문의 유형 분석·반복 이슈 원인 파악·응대 프로세스 정비라는 실제 업무가 프로필과 가장 직접 겹치고 경력 2년 이상 요건도 충족해 적합도는 오늘 가장 높습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 다시 연 원티드 원문 마감일 &#39;상시채용&#39; 표기, &#39;마감된 공고&#39; 문구 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/400419">https://www.wanted.co.kr/wd/400419</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>팀스파르타 · B2B 사업 운영 매니저 (AX 교육사업)</h3>
+      <div class="sub">서울 강남구 테헤란로 311 아남타워 · 확인 필요 · 등록 확인 필요 / 마감 상시채용</div>
+      <div class="bars">
+        <div><b>26/40</b>직무 경험</div>
+        <div><b>25/30</b>필수 자격</div>
+        <div><b>9/20</b>도메인</div>
+        <div><b>8/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 1~5년 (자격요건 운영 경력 1년 이상) · IT·플랫폼·교육 등 운영 경력 1년 이상, 숫자·계약·비용 정보를 정확히 다루는 능력, 이해관계자와 끝까지 해결하는 태도. 정산·매출 운영, 튜터 계약·인건비 정산, 고객사 청구·입금 모니터링, 운영 기준 수립과 비용 구조 최적화</dd>
+        <dt>맞는 역량</dt><dd>약 11개월 운영 기록을 월 단위로 관리하고 엑셀로 정리해 공유한 경험 / 협력사 자료 요청을 3일 안에 정리해 전달하고 야간·휴일 특이사항을 따로 공유한 이해관계자 대응 경험 / 매뉴얼 제작으로 팀 운영 기준을 마련한 경험이 &#39;운영 기준 수립&#39; 업무와 맞음</dd>
+        <dt>우선순위</dt><dd>3순위 · 경력 요건 1~5년에 무리 없이 들어가고 운영 기준 수립 업무가 매뉴얼 제작 경험과 맞아 3위에 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 다시 연 원티드 원문 마감일 &#39;상시채용&#39; 표기, &#39;마감된 공고&#39; 문구 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/400353">https://www.wanted.co.kr/wd/400353</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>핑크패커 · Business Operations Manager</h3>
+      <div class="sub">서울 종로구 동숭길 122-6 · 확인 필요 · 등록 확인 필요 / 마감 2026.12.31</div>
+      <div class="bars">
+        <div><b>24/40</b>직무 경험</div>
+        <div><b>22/30</b>필수 자격</div>
+        <div><b>10/20</b>도메인</div>
+        <div><b>9/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 2~5년 · 여러 업무와 마감을 동시에 관리한 경험, 문서·숫자·데이터를 정확히 다루는 능력, 외부 기관·파트너 커뮤니케이션, AI·디지털 도구 활용. TIPS·정부 R&amp;D 과제 일정·집행·증빙·보고·정산과 한국 HQ 비용·계약·행정·외부 벤더 관리</dd>
+        <dt>맞는 역량</dt><dd>협력사·본사와 일정을 맞추고 자료를 기한 안에 전달한 외부 커뮤니케이션 경험 / 사업 종료 5개월 전부터 운영 기록을 엑셀로 정리해 공유한 문서·데이터 관리 경험 / 생성형 AI로 자료 요약·리뷰를 하며 새 툴을 빠르게 익힌 경험</dd>
+        <dt>우선순위</dt><dd>4순위 · 12월 31일 마감이 정해져 있고 문서·일정·대외 커뮤니케이션 요건이 프로필과 맞지만 정부 과제 정산 실무 경험이 없어 4위에 둡니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 다시 연 원티드 원문 마감일 &#39;2026.12.31&#39; 표기, &#39;마감된 공고&#39; 문구 없음</dd>
+        <dt>원문</dt><dd><a href="https://www.wanted.co.kr/wd/398697">https://www.wanted.co.kr/wd/398697</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>토스(비바리퍼블리카) · DataOps Manager</h3>
+      <div class="sub">확인 필요 (원문에 근무지 표기 없음) · 정규직 · 등록 확인 필요 / 마감 확인 필요 (원문에 마감일 표기 없음)</div>
+      <div class="bars">
+        <div><b>20/40</b>직무 경험</div>
+        <div><b>17/30</b>필수 자격</div>
+        <div><b>17/20</b>도메인</div>
+        <div><b>7/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>연차 명시 없음 · 서비스·앱 로그 설계와 QA, 핵심 지표 정의와 일관성 유지, SQL 데이터 추출·검증, Tableau·Looker 대시보드, 데이터 마트·ETL, 데이터 운영 자동화. 전형에 SQL 사전과제 포함</dd>
+        <dt>맞는 역량</dt><dd>SQL(MS SQL)·Python으로 데이터를 다룬 기술 기반 / 데이터 누락 시 누락 지점을 찾아 재수신하고 매 교신 이슈를 Daily Report로 공유한 경험</dd>
+        <dt>우선순위</dt><dd>5순위 · 관심 산업인 데이터 처리와 가장 가깝지만 로그 설계·대시보드·ETL 실무 비중이 커서 경험 일치도가 낮습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 토스 채용 원문에 &#39;지원하기&#39; 버튼 2개 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://toss.im/career/job-detail?job_id=7995370003">https://toss.im/career/job-detail?job_id=7995370003</a></dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>브레디스헬스케어 · [CEO Staff] 사업운영/전략 매니저</h3>
+      <div class="sub">서울 성동구 성수동2가 · 정규직 · 등록 확인 필요 / 마감 확인 필요 (원문에 마감일 표기 없음)</div>
+      <div class="bars">
+        <div><b>22/40</b>직무 경험</div>
+        <div><b>18/30</b>필수 자격</div>
+        <div><b>8/20</b>도메인</div>
+        <div><b>9/10</b>근무 조건</div>
+      </div>
+      <dl>
+        <dt>요구 경력·자격</dt><dd>경력 3년 이상 · 관련 업무 3년 이상, 해외 출장 결격사유 없음, 의료기기·바이오·헬스케어 시장을 배우려는 의지. 주요 고객 대응(프로세스 안내, 결과 보고, 질의 응대), 서비스·제품 프로세스 기획·구축·운영, 경영기획 지원. 우대: Python·R 데이터 분석, CRM 도구 경험, 10명 안팎 스타트업 경험</dd>
+        <dt>맞는 역량</dt><dd>Python 활용 경험이 우대사항 &#39;Python·R 데이터 분석&#39;과 맞음 / 매뉴얼 제작으로 운영 기준을 세운 경험이 &#39;서비스 프로세스 기획·구축·운영&#39;과 연결됨 / 처음 접한 위성 관제 업무에 빠르게 적응한 경험이 헬스케어 도메인 학습 요구와 연결됨</dd>
+        <dt>우선순위</dt><dd>6순위 · CEO 직속으로 운영과 전략을 함께 맡는 자리지만 경력 3년 이상 요건과 헬스케어 도메인 경험 부족으로 감점했습니다.</dd>
+        <dt>모집 확인</dt><dd>오늘 연 그리팅 원문에 &#39;지원하기&#39; 링크 있음, 마감 표시 없음</dd>
+        <dt>원문</dt><dd><a href="https://bredis.career.greetinghr.com/o/93169">https://bredis.career.greetinghr.com/o/93169</a></dd>
+      </dl>
+    </div>
+    
+  </section>
+
+  
+  <section class="top">
+    <div class="sec-head"><span class="badge">TOP 3</span><h2>오늘의 추천 TOP 3</h2></div>
+    
+    <div class="card">
+      <h3><span class="rank">1</span>한국모바일결제 · 서비스 운영 매니저</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>문의 유형 분석, 반복 이슈 원인 파악, 응대 프로세스 정비가 모두 위성 관제에서 실제로 해 본 일과 겹쳐 오늘 공고 중 적합도가 가장 높습니다.</dd>
+        <dt>이력서 강조점</dt><dd>반복 이슈를 선조치형과 보고형으로 나누고 매뉴얼 틀을 만들어 대응 시간을 20분에서 10분으로 줄인 경험</dd>
+        <dt>포트폴리오</dt><dd>위성 관제 대응 매뉴얼 제작과 반복 이슈 정리 문서 사례</dd>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3><span class="rank">2</span>팀스파르타 · B2B 사업 운영 매니저 (AX 교육사업)</h3>
+      <dl>
+        <dt>먼저 지원할 이유</dt><dd>운영 경력 1년 이상이면 지원할 수 있어 경력 요건 부담이 가장 적고, 운영 기준 수립 업무가 매뉴얼 제작 경험과 맞습니다.</dd>
+        <dt>이력서 강조점</dt><dd>협력사 자료 요청을 보통 3일 안에 정리해 전달하고 야간·휴일 특이사항을 따로 공유한 경험</dd>
+        <dt>포트폴리오</dt><dd>운영 기록 월별 관리 엑셀과 운영툴 개선 요구사항 정리 자료</dd>
+      </dl>
+    </div>
+    
+  </section>
+  
+
+  <section>
+    <div class="sec-head"><span class="badge">TODO</span><h2>오늘 해야 할 액션 3가지</h2></div>
+    <ol class="actions">
+      <li>딜로이트 안진회계법인 공고의 업무 항목(성과관리, 예산관리, 원가·수익성 분석)을 하나씩 놓고 운영 기록 관리 경험과 연결되는 문장을 한 줄씩 써 보기</li><li>한국모바일결제 &#39;바로&#39; 서비스 소개를 찾아보고 점주·이용자 문의 유형 3가지를 직접 적어 지원서에 반영하기</li><li>SK네트웍스서비스 사업기획(12월 27일 마감)과 핑크패커(12월 31일 마감) 중 이번 주에 낼 곳을 정하고 달력에 마감일 적어 두기</li>
+    </ol>
+  </section>
+
+  <div class="verdict">
+    <h2>오늘의 한 줄 결론</h2>
+    <p>오늘 한 곳만 지원한다면 한국모바일결제 서비스 운영 매니저입니다. 반복 이슈 원인 분석과 응대 매뉴얼 정비라는 핵심 업무가 위성 관제에서 대응 시간을 절반으로 줄인 경험과 그대로 맞고, 경력 2년 이상 요건도 충족합니다. 표 1위의 딜로이트는 마감이 12월 29일이라 다음 순서로 준비하면 됩니다.</p>
+  </div>
+
+  <section>
+    <div class="sec-head"><span class="badge">SOURCE</span><h2>출처</h2></div>
+    <ul class="sources">
+      <li><a href="https://linkareer.com/activity/363070">딜로이트 안진회계법인 회계감사부문 기업 전략기획 및 경영관리(성과관리, 원가/수익성분석(관리회계)) 신입 컨설턴트</a></li><li><a href="https://www.wanted.co.kr/wd/400419">한국모바일결제 서비스 운영 매니저</a></li><li><a href="https://www.wanted.co.kr/wd/400353">팀스파르타 B2B 사업 운영 매니저 (AX 교육사업)</a></li><li><a href="https://www.wanted.co.kr/wd/398697">핑크패커 Business Operations Manager</a></li><li><a href="https://toss.im/career/job-detail?job_id=7995370003">토스(비바리퍼블리카) DataOps Manager</a></li><li><a href="https://bredis.career.greetinghr.com/o/93169">브레디스헬스케어 [CEO Staff] 사업운영/전략 매니저</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="badge">OPS</span><h2>운영 지표</h2></div>
+    <p class="note">2026.11.20부터 매일 운영 중 · 누적 27일</p>
+    <p class="note">오늘 검색 23회 · 원문 확인 30건 · 검토 후 제외 5건 · 추천 6건</p>
+    
+    <p class="note">제외한 공고: 러닝포인트 서비스 운영 매니저, 비누랩스 [비누커리어] Business Development Manager, 히어닷컴코리아 Sales Ops Project Manager, 오픈서베이 Operations Manager, 아이지에이웍스 [디파이너리] 운영 지원 매니저, 한화컴파운드 대졸 신입(기획), SM엔터테인먼트 FC 매니지먼트, 레브잇 쇼포트 Problem Solver, 카카오뱅크 IT 기획 담당자, 인티그레이션 운영 매니저, 에어키친 운영지원 매니저(원문 &#39;마감된 공고&#39; 또는 &#39;마감&#39; 표시) / 원티드랩 Business Development Manager(근무지 미국 산호세, 경력 5년 이상), 세븐픽쳐스 플랫폼 운영 리드(경력 3년 이상, 파트타임 매니저 관리 리드급), 리멤버앤컴퍼니 B2B Sales Solution 영업(B2B 솔루션 영업 경력 3년 이상) / 롯데상사 전략기획(경력 3~10년, 오늘 17시 마감, 오늘 열린 원문이 저장본뿐), 이마트 사업관리팀 사업전략/기획(대기업 경영관리 경력 3~5년 이상, 저장본뿐), 에이치제이웨이브 신규 브랜드 사업운영 매니저(경력 3년 이상, 브랜드MD 직무, 저장본뿐), 토스플레이스 Business Operations Manager(POS 솔루션 실무 필수, 10월 저장본뿐), 팀스파르타 B2G 사업기획 매니저·B2G 사업 운영 매니저(10월 저장본뿐) / SK네트웍스서비스 Solution CIC 사업기획 담당자, CJ올리브영 Corporate Strategy Manager(오늘 원문에서 모집 중이나 최대 6건 제한으로 순위 밖) / 원티드 5건, 리멤버 2건, 인크루트 1건, 데모데이 1건, 캐치 모바일 1건(오늘 원문 열기 실패)</p>
+    
+    
+    <p class="note">지난 리포트:
+      <a href="../archive/2026-12-17.html">12-17</a> · <a href="../archive/2026-12-16.html">12-16</a> · <a href="../archive/2026-12-15.html">12-15</a> · <a href="../archive/2026-12-14.html">12-14</a> · <a href="../archive/2026-12-13.html">12-13</a> · <a href="../archive/2026-12-11.html">12-11</a> · <a href="../archive/2026-12-10.html">12-10</a> · <a href="../archive/2026-12-09.html">12-09</a> · <a href="../archive/2026-12-08.html">12-08</a> · <a href="../archive/2026-12-07.html">12-07</a> · <a href="../archive/2026-12-06.html">12-06</a> · <a href="../archive/2026-12-05.html">12-05</a> · <a href="../archive/2026-12-04.html">12-04</a> · <a href="../archive/2026-12-03.html">12-03</a>
+    </p>
+    
+  </section>
+
+  <footer>Claude 예약 작업이 공고를 분석하고, GitHub Actions가 매일 자동으로 만든 페이지예요. 생성 2026-12-17 09:02 KST</footer>
+</div>
+</body>
+</html>
