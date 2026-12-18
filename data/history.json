@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-18",
+    "ops": {
+      "searches": 22,
+      "fetched": 46,
+      "excluded": [
+        "러닝포인트 서비스 운영 매니저, 이너트립 운영매니저(워크샵 운영), 슈퍼진 글로벌 서비스 기획/운영, 채널코퍼레이션 [채널톡] Strategy Specialist, 화해글로벌 CX Operations Manager·정보보안(원문 '마감된 공고' 표시)",
+        "SM엔터테인먼트 FC 매니지먼트, 모두의연구소 테크 커뮤니티 매니저, 아이지에이웍스 수익화 운영 매니저 2건, 레브잇 쇼포트 Problem Solver, 카카오뱅크 법인 여신 상품 기획·IT 기획, 케이뱅크 체크카드 상품, 넥스트그라운드 앱/웹 서비스 기획(캐치 원문 '마감' 표시)",
+        "원티드랩 Product Owner(경력 7년 이상), 버핏서울 영업기획 매니저(경력 5~12년), 빅워크 사업 기획·운영 팀장(경력 8년 이상), 세븐픽쳐스 플랫폼 운영 리드(경력 3년 이상 리드급), 리멤버앤컴퍼니 B2B Sales Solution 영업(B2B 영업 경력 3년 이상), 화해글로벌 B2B 광고 세일즈·글로벌 인플루언서 마케팅(영업·마케팅 직무), 스테이폴리오 운영매니저(숙박 운영 경력 3~6년, 야간 당직)",
+        "플레이스앤 영업운영 매니저(1년 계약직, 경력 3~8년), 인티그레이션 운영 매니저(계약직), 팀스파르타 교육 운영기획 매니저(인턴 전환형)",
+        "팀스파르타 B2G 사업 운영 매니저, 나라스페이스테크놀로지 [운영] 서비스 기획자, 화해글로벌 광고사업 운영, 미소 Product Operations Manager(오늘 열린 원문이 10월 저장본뿐이라 현재 모집 여부 확인 불가), 브레디스헬스케어 [CEO Staff] 사업운영/전략 매니저(오늘 원문 다시 열기 실패)",
+        "딜로이트 안진회계법인 전략기획·경영관리 신입 컨설턴트(D-3), CJ올리브영 Corporate Strategy Manager(오늘 원문에서 모집 중이나 최대 6건 제한으로 순위 밖)",
+        "원티드 10건, 리멤버 2건(오늘 원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "리멤버앤컴퍼니",
+        "title": "커뮤니티 Growth Manager",
+        "total": 62,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/368625"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "토스(비바리퍼블리카)",
+        "title": "DataOps Manager",
+        "total": 61,
+        "deadline_text": "확인 필요 (원문에 마감일 표기 없음)",
+        "url": "https://toss.im/career/job-detail?job_id=7995370003"
+      },
+      {
+        "company": "SK네트웍스서비스",
+        "title": "[SK네트웍스서비스] 2026년 12월 Solution CIC 사업기획 담당자 채용",
+        "total": 56,
+        "deadline_text": "2026.12.27 (일) 23:59",
+        "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612020002051"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "ops": {
       "searches": 23,
