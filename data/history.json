@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-24",
+    "ops": {
+      "searches": 22,
+      "fetched": 34,
+      "excluded": [
+        "SM엔터테인먼트 FC 매니지먼트, 아이지에이웍스 애드팝콘 수익화 운영 매니저, 쿠팡 주니어 Data PM, 두루두루아티스트컴퍼니 매니저, 휴온스 안과사업실, 카카오뱅크 법인 여신 상품 기획, 해커스어학원 기획마케팅(캐치 원문 '마감' 표시)",
+        "크레이빙콜렉터 오퍼레이션 매니저(원티드 원문 '마감된 공고'), 버핏서울 러닝 비즈니스기획자(리멤버 원문 '마감된 공고'), 아이비커리어 잡매니저·인이지 분야별 인재 채용(사람인 원문 '마감되었습니다'), 마인드뮤 EAP 사업운영 매니저(잡코리아 '마감'), 어라운딧 콘텐츠 운영 매니저(계약직, 마감)",
+        "핀브릿지 서비스 PM(서비스 기획 PM 경력 3년 이상과 포트폴리오 필수), 리멤버앤컴퍼니 B2B Sales(B2B 솔루션 영업 3년 이상), 크레비스파트너스 신시어리 B2B 세일즈(굿즈 제작·영업 경력 필요), 인플루디오 포카마켓 사업 개발(마감일 10/25 경과)",
+        "인티그레이션 운영 매니저 2건(계약직), 크리노브 광고/사업 프로젝트 매니저(인턴)",
+        "링커리어 인사담당자·수퍼빈 HRM/HRD(직무 불일치), 링커리어 콘텐츠 에디터(대외활동)",
+        "팀스파르타 B2G 사업 운영 매니저·나인투원 쏘카일레클 운영기획 매니저·하이앤드 사업운영 매니저(오늘 연 원문이 10월~12월 초 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "수퍼빈 현장서비스 운영지원(오늘 원문에서 모집 중이나 최대 6건 제한으로 순위 밖)",
+        "앳홈 THOME Business Builder, 화해글로벌 사업운영, 원티드 1건, 캐치 2건, 더팀스 1건, 리멤버 1건(원문 열기 실패), 사람인 2건·잡코리아 1건(요청 한도 초과로 열지 못함), 인크루트 1건(접근 차단)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "이지원인터넷서비스",
+        "title": "사업운영팀 신입사원 채용 (경력무관)",
+        "total": 65,
+        "deadline_text": "접수기간 : 2026-12-18 18시 ~ 2027-01-17 24시",
+        "url": "https://freehire.me/jobs/saeobunyeongtim-sinibsaweon-caeyong-gyeongryeogmugwan-ju-ijiweoninteonesseobiseu-ltqoqye2"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "커넥팅더닷츠",
+        "title": "서비스운영 매니저 (Service Operations Manager)",
+        "total": 73,
+        "deadline_text": "채용 완료 시 조기 마감",
+        "url": "https://inthiswork.com/archives/429879"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "수퍼빈",
+        "title": "[전략기획] CX기획 및 고객상담",
+        "total": 67,
+        "deadline_text": "확인 필요 (마감일 표기 없음)",
+        "url": "https://inthiswork.com/archives/432001"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "ops": {
       "searches": 30,
