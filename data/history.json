@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-26",
+    "ops": {
+      "searches": 19,
+      "fetched": 29,
+      "excluded": [
+        "한화컴파운드 기획 신입·SM엔터테인먼트 FC 매니지먼트·비에이티 주니어 CMO Staff·카카오뱅크 IT 기획(캐치 원문 '마감' 표시), 인플루디오 글로벌 운영 매니저·누리하우스 커뮤니티 매니저·자리컴퍼니 그로스 마케터(리멤버 원문 '마감된 공고'), 코드하나 해봄 운영 매니저(인크루트 '마감되었습니다', 근무지 군포)",
+        "비누랩스 Operations Manager(경력 3~5년, 마감일 10/17 경과), 화해글로벌 광고사업 운영(경력 3년 이상, 오늘 연 원문이 10월 저장본뿐), 리멤버앤컴퍼니 광고사업 B2B Sales(B2B 영업 3년 이상), 크레비스파트너스 신시어리 B2B 세일즈(B2B 세일즈·굿즈 제작 경력 필요), 엘리스그룹 데이터센터 사업개발·운영(경력 4년 이상), 루닛 Commercial Operations Manager(경력 3~5년, 저장본 기준 '지원 마감')",
+        "커넥팅더닷츠 서비스운영 매니저·수퍼빈 CX기획 및 고객상담·수퍼빈 HRM/HRD·이지원인터넷서비스 사업운영팀 신입·대영모빌리티 운영사업관리팀·팀스파르타 B2G 사업 운영 매니저(오늘 연 원문이 지난 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "도르 Growth Manager(근무지·고용형태 표기 없음, 게임 커뮤니티 운영 중심), 링커리어 콘텐츠 에디터(대외활동, 접수기간 경과)",
+        "그라운드원 주니어 사업운영·기획 매니저, 수퍼빈·커넥팅더닷츠 회사 채용 페이지, 그룹바이 1건, 리멤버 1건, 캐치 3건, 더팀스 3건, 원티드 2건(원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "리멤버앤컴퍼니",
+        "title": "커뮤니티 Growth Manager",
+        "total": 66,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/368625"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "ops": {
       "searches": 22,
