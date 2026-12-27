@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-27",
+    "ops": {
+      "searches": 18,
+      "fetched": 30,
+      "excluded": [
+        "리디 글로벌 자유연재 플랫폼 운영 매니저·엔라이튼 운영 담당자·레드블루 오퍼레이션 매니저·러닝포인트 서비스 운영 매니저·인핸스 Strategy Manager·팀스파르타 B2B 사업 운영 매니저 중복 공고(원티드 원문 '해당 공고는 마감된 공고입니다')",
+        "케이시크릿 Operation Manager·굿뉴스에너지 Business Operation Manager(리멤버 원문 '마감된 공고'), 루닛 Commercial Operations Manager(직행 '마감'), 화이트큐브 패러데이 사업운영 매니저(인디스워크 '마감된 공고 혹은 비공개')",
+        "한화컴파운드 기획 신입·SM엔터테인먼트 FC 매니지먼트·호반그룹 신입 공채·아이지에이웍스 수익화 운영 매니저·그린웹서비스 검색서비스 운영(캐치 원문 '마감' 표시)",
+        "원티드랩 시니어 교육 사업개발(경력 8년 이상), 글로벌 명품그룹사 Operations Manager(경력 5~10년, 헤드헌팅), 노벨라스튜디오 경영지원 매니저(회계·HR 중심으로 직무 불일치)",
+        "브레인데크 경영기획 매니저·지니너스 사업운영본부 사업지원·팀스파르타 B2G 사업 운영 매니저·오렌지스퀘어 사업 운영 매니저·토스플레이스 Business Operations Manager(오늘 연 원문이 지난 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "화해글로벌 사업운영, 에봄에이아이 Operation Manager, 빅케어 전략기획팀 서비스기획 매니저 외 원티드 4건, 리멤버 1건, 인크루트 1건, 더팀스 1건, 잡다 1건(원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "마이리얼트립",
+        "title": "국내사업실 국내 T&A팀 사업개발 매니저 (신입)",
+        "total": 66,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/371204"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "리멤버앤컴퍼니",
+        "title": "커뮤니티 Growth Manager",
+        "total": 66,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/368625"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "스테이그리드",
+        "title": "경영 전략기획 담당자",
+        "total": 59,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/395130"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "ops": {
       "searches": 19,
