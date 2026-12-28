@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-28",
+    "ops": {
+      "searches": 19,
+      "fetched": 48,
+      "excluded": [
+        "버즈빌 Operation Manager(경력 3년 미만)·캐치테이블 B2B 오퍼레이션 매니저·오픈서베이 Operations Manager·유니브 유니브클래스 운영 매니저·비누랩스 Senior Operations Manager·리멤버앤컴퍼니 리드젠사업 운영 PM·올거나이즈 프로젝트 매니저·서브원 Tech PM·굿뉴스에너지 Business Operation Manager(리멤버 원문 '마감된 공고')",
+        "비누랩스 [에브리타임] Operations Manager·케이엠파크 운영담당자·러닝포인트 서비스 운영 매니저(원티드 원문 '해당 공고는 마감된 공고입니다'), 플레이스앤 운영 매니저·미소 Product Operations Manager(데모데이 '지원 마감'), 한화컴파운드 기획 신입·SM엔터테인먼트 FC 매니지먼트·카카오뱅크 IT 기획·네이버 신성장 사업개발·네이버 인도 투자 사업개발(캐치 '마감')",
+        "원티드랩 시니어 교육 사업개발(경력 8년 이상), 매드업 글로벌 솔루션 운영 매니저(Google Ads·Meta 광고 직접 운영 경험 필요), 아파트멘터리 매니저 운영·관리 담당자(인테리어 현장 경력 3년 이상), 에치엠엘리베이터 사업운영(해외)(제조업 해외영업 3년 이상·비즈니스 영어, 저장본만 열림), 딜로이트 안진회계법인 전략기획·경영관리 신입 컨설턴트(관리회계 중심, 저장본만 열림)",
+        "무하유 AI 서비스 품질 및 운영 매니저·팀스파르타 B2B AX 사업운영 담당자(계약직), 스테이그리드 경영 전략기획 담당자(오늘 모집 중이나 경력 3년 이상 요건으로 점수가 가장 낮아 6개 상한에서 제외)",
+        "오렌지스퀘어 사업 운영 매니저·팀스파르타 B2G 사업 운영 매니저·더크리스피 Corporate Operations Manager·더파운더즈 HRM Ops 매니저·홈앤코 Growth Owner·플레이디 신사업 담당자·시큐아이 기획·마이리얼트립 T&A 미주/대양주 사업개발 매니저(오늘 연 원문이 지난 저장본뿐이라 현재 모집 여부 확인 불가)",
+        "원티드 8건, 리멤버 1건, 캐치 1건(원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "브레디스헬스케어",
+        "title": "[CEO Staff] 사업운영/전략 매니저",
+        "total": 69,
+        "deadline_text": "확인 필요",
+        "url": "https://bredis.career.greetinghr.com/ko/o/93169"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      },
+      {
+        "company": "팀스파르타",
+        "title": "B2B 사업 운영 매니저 (AX 교육사업)",
+        "total": 68,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400353"
+      },
+      {
+        "company": "핑크패커",
+        "title": "Business Operations Manager",
+        "total": 65,
+        "deadline_text": "2026.12.31",
+        "url": "https://www.wanted.co.kr/wd/398697"
+      },
+      {
+        "company": "마이리얼트립",
+        "title": "국내사업실 국내 T&A팀 사업개발 매니저 (신입)",
+        "total": 66,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/371204"
+      },
+      {
+        "company": "리멤버앤컴퍼니",
+        "title": "커뮤니티 Growth Manager",
+        "total": 66,
+        "deadline_text": "채용 시 마감",
+        "url": "https://linkareer.com/activity/368625"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "ops": {
       "searches": 18,
