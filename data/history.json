@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-31",
+    "ops": {
+      "searches": 22,
+      "fetched": 41,
+      "excluded": [
+        "프렌트립 웰니스 프로그램 기획·운영 매니저·오픈서베이 Operations Manager·이너트립 운영매니저·벙커키즈 위프 Operation Manager·인핸스 Data Solutions Manager·샵라이브 HR Associate(원티드 원문 '해당 공고는 마감된 공고입니다')",
+        "오픈서베이 Operations Manager·리멤버앤컴퍼니 리드젠사업 운영 PM·채널코퍼레이션 Strategy Specialist(리멤버 '마감된 공고'), 헤렌 운영 매니저·로민 데이터 매니저(데모데이 '마감된 채용공고입니다'), 아이비커리어 잡매니저(사람인 '접수마감'), 누비랩 Business Operations Manager·클래스101 Operation Manager(인디스워크 '마감된 공고 혹은 비공개'), 클래스101 세일즈 오퍼레이션 매니저·Operation Manager·무하유 AI 서비스 품질 및 운영 매니저(더팀스 접수기간 종료)",
+        "SM엔터테인먼트 FC 매니지먼트·지마켓 뷰티 Key Account Manager·카카오뱅크 IT 기획·HL로보틱스 PM·파두 CEO Office 등 캐치 7건(원문 '마감' 표시, 저장본만 열림)",
+        "원티드랩 시니어 교육 사업개발(경력 8년 이상), 쿠키플레이스 크레페 시니어 운영 매니저(경력 5년 이상), 원티드랩 Product Owner(경력 7년 이상), 리멤버앤컴퍼니 광고사업 B2B Sales Manager·B2B Sales Solution 영업(B2B 영업 3년 이상), 체험 경영관리실장(경력 4년 이상, 마감일 경과), 토스플레이스 Business Operations Manager(오프라인 결제 실무 필수, 저장본만 열림)",
+        "공공도시 상권·도시재생 사업 매니저·콘텐츠·경영지원 매니저(모집 중이나 도시재생·콘텐츠 직무로 업무 일치도가 낮아 기준 점수 미달)",
+        "아정네트웍스 [아정당] 전략기획 매니저(오늘 원티드 원문에 마감 안내는 없으나 어제 다른 원문에서 '마감된 공고예요' 확인, 모집 여부 불분명)",
+        "팀스파르타 B2B 사업 운영 매니저·핑크패커 Business Operations Manager·브레디스헬스케어 사업운영/전략 매니저(오늘 원문 열기 실패로 모집 여부 확인 불가), 팀스파르타 B2G 사업 운영 매니저·오렌지스퀘어 사업 운영 매니저·비누랩스 Operations Manager(오늘 연 원문이 10월 저장본뿐)",
+        "원티드 15건, 캐치 1건, 리멤버 1건(원문 열기 실패)"
+      ]
+    },
+    "jobs": [
+      {
+        "company": "세븐픽쳐스",
+        "title": "[동행클럽] 플랫폼 운영 리드 (Operations & CX)",
+        "total": 61,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/397754"
+      },
+      {
+        "company": "한국모바일결제",
+        "title": "서비스 운영 매니저",
+        "total": 74,
+        "deadline_text": "상시채용",
+        "url": "https://www.wanted.co.kr/wd/400419"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "ops": {
       "searches": 23,
